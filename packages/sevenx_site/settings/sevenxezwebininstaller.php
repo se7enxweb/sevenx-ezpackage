@@ -5,7 +5,7 @@
 // ## BEGIN COPYRIGHT, LICENSE AND WARRANTY NOTICE ##
 // SOFTWARE NAME: Exponential
 // SOFTWARE RELEASE: 6.0.x
-// COPYRIGHT NOTICE: Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+// COPYRIGHT NOTICE: Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
 // SOFTWARE LICENSE: GNU General Public License v2.0 (or any later version)
 // NOTICE: >
 //   This program is free software; you can redistribute it and/or
@@ -3060,7 +3060,7 @@ class SevenxeZWebinInstaller extends eZSiteInstaller
                                 'RootNodeDepth' => $homeNodeDepth,
                                 'MetaDataArray' => array(
                                     'author' => '7x',
-                                    'copyright' => 'Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.',
+                                    'copyright' => 'Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.',
                                     'description' => 'A website made with Exponential',
                                     'keywords' => 'exponential, cms, website'
                                 )
@@ -3363,7 +3363,7 @@ class SevenxeZWebinInstaller extends eZSiteInstaller
         $siteINI->setVariable( 'SiteSettings', 'RootNodeDepth', $this->homeNodeDepth() );
         $siteINI->setVariable( 'SiteSettings', 'MetaDataArray', array(
             'author' => '7x',
-            'copyright' => 'Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.',
+            'copyright' => 'Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.',
             'description' => 'A website made with Exponential',
             'keywords' => 'exponential, cms, website'
         ) );
