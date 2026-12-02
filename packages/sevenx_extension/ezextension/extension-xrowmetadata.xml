@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension name="xrowmetadata">
-  <file name=".github" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="FUNDING.yml" path="/.github" md5sum="a65c763ef0340e232cfe8c274f56fca0"/>
-  <file name="README.md" md5sum="de6ebad73ab13076cf800d088c0fb394"/>
+  <file name="CHANGELOG.md" md5sum="7dc3910eedb499d7071d690e157d7609"/>
+  <file name="README.md" md5sum="b46ad3b81c9a4b2edf27a3f143f3d416"/>
   <file name="autoloads" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="eztemplateautoload.php" path="/autoloads" md5sum="19e0a3b1bfa91dd428ce08ed37cccbf2"/>
+  <file name="eztemplateautoload.php" path="/autoloads" md5sum="42202a1a032162406d01a8f33334e16f"/>
   <file name="xrowmetadatalicenseoperator.php" path="/autoloads" md5sum="736f64876d6fa27f5b13fab70c1141ad"/>
   <file name="xrowmetadatalicensepickeroperator.php" path="/autoloads" md5sum="117b3cb83d5e1016d5fb4ee89b178889"/>
-  <file name="xrowmetadataoperator.php" path="/autoloads" md5sum="5ec3083011db21d116dd98ac8c1e0b84"/>
+  <file name="xrowmetadataoperator.php" path="/autoloads" md5sum="a4116cf5927f75c269d85a31afdfcce9"/>
+  <file name="xrowmetadatashareoperator.php" path="/autoloads" md5sum="c8959ee91791329f83d0dfa9749a54df"/>
   <file name="bin" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="php" path="/bin" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="xrowmetadatalicenses.php" path="/bin/php" md5sum="9520cc527517efac81e66f63da183cd9"/>
@@ -29,7 +29,7 @@
   <file name="sitemap.php" path="/classes/runnable/cronjobs" md5sum="299bc06937e9fac166cb34cc77a975fe"/>
   <file name="views" path="/classes/runnable" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="sitemaps" path="/classes/runnable/views" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="index.php" path="/classes/runnable/views/sitemaps" md5sum="ac53a7dda6e5a59dcea06175c7bbeaea"/>
+  <file name="index.php" path="/classes/runnable/views/sitemaps" md5sum="a357c8f9cfc9c198bf6c439be3231c41"/>
   <file name="robots.php" path="/classes/runnable/views/sitemaps" md5sum="b0072b5163ccb2275bc8b47dc87fc753"/>
   <file name="structs" path="/classes" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="xrowmetadata.php" path="/classes/structs" md5sum="c4b1802dcdd74134a8b7b318f65ab33d"/>
@@ -46,13 +46,15 @@
   <file name="xrowmetadatalicenseheader.php" path="/classes" md5sum="8c4e3ac3ed45f5ccf77021b37650fb60"/>
   <file name="xrowmetadatalicensepicker.php" path="/classes" md5sum="c07f41ca686b32f5eb8d0126c04526c9"/>
   <file name="xrowmetadataopengraphimage.php" path="/classes" md5sum="30902ad0d30f028b99a1f80259e218e7"/>
+  <file name="xrowmetadatashare.php" path="/classes" md5sum="a44639aa5aab850bc211d9e13f9187eb"/>
+  <file name="xrowmetadatashareresolver.php" path="/classes" md5sum="27a9fd421e6ae19818c7ee31cb539db2"/>
   <file name="xrowmobilesitemap.php" path="/classes" md5sum="26d254518ec6e674513e96fd167d318a"/>
   <file name="xrowsitemap.php" path="/classes" md5sum="ca179a75b97abaf619b310407525926c"/>
   <file name="xrowsitemapindex.php" path="/classes" md5sum="7e91b8293571df6e4e2fe6723df78d40"/>
   <file name="xrowsitemaplist.php" path="/classes" md5sum="63233b95285280fe4a24cf355831e3fb"/>
   <file name="xrowsitemaptools.php" path="/classes" md5sum="88eb3110ae4f6e42346aef1c286ee486"/>
   <file name="xrowsiteupdater.php" path="/classes" md5sum="c67ef6b616240780806cab6c562b2ba7"/>
-  <file name="composer.json" md5sum="88d4011c02e769214f77c6dd55976f58"/>
+  <file name="composer.json" md5sum="a70d2ea9cbf7a038f85a6c48d96a3a4c"/>
   <file name="cronjobs" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="archivesitemap.php" path="/cronjobs" md5sum="ae9b48f4ba05a2c85cefa30f279a917e"/>
   <file name="mobilesitemap.php" path="/cronjobs" md5sum="b946a207efe1563e66c0ec144c812968"/>
@@ -62,11 +64,19 @@
   <file name="xrowmetadata" path="/datatypes" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="xrowmetadatatype.php" path="/datatypes/xrowmetadata" md5sum="7db880f6bee2de8a9822da325dadc48c"/>
   <file name="design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
+  <file name="admin4" path="/design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
+  <file name="stylesheets" path="/design/admin4" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
+  <file name="xrowmetadata_share.css" path="/design/admin4/stylesheets" md5sum="0656a4521c919f01110e6802d4560811"/>
+  <file name="templates" path="/design/admin4" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
+  <file name="tabs" path="/design/admin4/templates" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
+  <file name="share_preview.tpl" path="/design/admin4/templates/tabs" md5sum="802950b7c251766916d58a265bf28728"/>
+  <file name="share_preview_header.tpl" path="/design/admin4/templates/tabs" md5sum="5cc7c77f873ef483cc5f9bfce06ff3b5"/>
   <file name="standard" path="/design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="javascript" path="/design/standard" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="admin-maxlength.js" path="/design/standard/javascript" md5sum="e9278ee33cb00a02f1c6c80aa83e4c2a"/>
   <file name="xrowmetadata_edit.js" path="/design/standard/javascript" md5sum="90a98e939c819ce388dfb5243f36230f"/>
   <file name="xrowmetadata_license_picker.js" path="/design/standard/javascript" md5sum="fcb7fd6430460f1a2fa8338808bbacee"/>
+  <file name="xrowmetadata_share.js" path="/design/standard/javascript" md5sum="eb47da07841983ed9f17432585767cf6"/>
   <file name="stylesheets" path="/design/standard" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="admin-maxlength.css" path="/design/standard/stylesheets" md5sum="e5c00fa07db3b480ecba6f1e220366f8"/>
   <file name="xrowmetadata.css" path="/design/standard/stylesheets" md5sum="05e91d53662d28d2dc826e6a7eda1483"/>
@@ -92,35 +102,46 @@
   <file name="license_notice.tpl" path="/design/standard/templates/xrowmetadata" md5sum="fc6cccbf7d0654b67ad76d88ff8799c7"/>
   <file name="license_picker.tpl" path="/design/standard/templates/xrowmetadata" md5sum="5ddea262b8c228898e52182dac1ecdb9"/>
   <file name="opengraph_image.tpl" path="/design/standard/templates/xrowmetadata" md5sum="3184af0553ad7f83461f5575b215aeb6"/>
+  <file name="share_head.tpl" path="/design/standard/templates/xrowmetadata" md5sum="4cbeb403926f3919d059cffa508bb5d2"/>
+  <file name="share_links.tpl" path="/design/standard/templates/xrowmetadata" md5sum="48950577b4a436aac07975af69d6693c"/>
   <file name="doc" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="licenses.md" path="/doc" md5sum="09bb71b69b7b563d9d5cceb0a716a8bd"/>
   <file name="readme.txt" path="/doc" md5sum="deec8692def855d00320333e7e204bd3"/>
-  <file name="extension.xml" md5sum="0c82f78b78ad0ddf6fc4feaca8022b98"/>
-  <file name="ezinfo.php" md5sum="c730549a4dc8717e5d110d70c50d4570"/>
+  <file name="share.md" path="/doc" md5sum="6f7765f096bdd807a52c45c280da2fc0"/>
+  <file name="extension.xml" md5sum="79e3b1eb22a5d0046ca0488fcc25ca52"/>
+  <file name="ezinfo.php" md5sum="0231e4a27863696b10fd53c917c1c109"/>
   <file name="modules" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="sitemaps" path="/modules" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="index.php" path="/modules/sitemaps" md5sum="de562f6b63a7faa746b52967a95c7d2a"/>
   <file name="module.php" path="/modules/sitemaps" md5sum="403f06c9f7740ac6691500d0be165a98"/>
   <file name="robots.php" path="/modules/sitemaps" md5sum="ea02ae5b50f3625dbfd69e91c94b8a10"/>
   <file name="settings" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
+  <file name="admininterface.ini.append.php" path="/settings" md5sum="3ea3dbf83066e2b358a7a4ff135859a4"/>
   <file name="content.ini.append.php" path="/settings" md5sum="6863c966525d638ed62ae02a51f92eee"/>
   <file name="cronjob.ini.append.php" path="/settings" md5sum="413580acf73c36ce1f502c9bcb093f2c"/>
   <file name="datatype.ini.append.php" path="/settings" md5sum="0e9e6d3741dc2c6c93c58f4213b14258"/>
-  <file name="design.ini.append.php" path="/settings" md5sum="b0a195c8d59a95cc1a5d603898bc0381"/>
+  <file name="design.ini.append.php" path="/settings" md5sum="3a8eae548bbadcc2b8cf99e52fb5f63a"/>
   <file name="ezfind.ini.append.php" path="/settings" md5sum="623dc2152c2b9e3b1ef086a0b1bea2d9"/>
   <file name="image.ini.append.php" path="/settings" md5sum="ff6749bdb43211c892f8d349572ba7f4"/>
   <file name="module.ini.append.php" path="/settings" md5sum="83be4b856fb3718505983f7d1996ab81"/>
   <file name="site.ini.append.php" path="/settings" md5sum="c837a5452b306f93fd8d5c3b04da7a3b"/>
-  <file name="xrowmetadata.ini.append.php" path="/settings" md5sum="b7efbf46aca3defaec6cc4a0084d5fe7"/>
+  <file name="xrowmetadata.ini.append.php" path="/settings" md5sum="ed0b986d57610979b9f447e60c767992"/>
   <file name="xrowsitemap.ini.append.php" path="/settings" md5sum="ef8d7a6cf73c03f6257a6cc11e190ed8"/>
   <file name="share" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="licenses" path="/share" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="README.md" path="/share/licenses" md5sum="3ab372e974cef998ab7ed5f1fd072223"/>
   <file name="licenses.json" path="/share/licenses" md5sum="a85bfa460d9b8c1225068bd49f042c87"/>
   <file name="tests" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="xrowmetadataTranslationFilesTest.php" path="/tests" md5sum="72c933df82c8cd4bdca33b54c8d43993"/>
+  <file name="xrowMetadataShareConfigTest.php" path="/tests" md5sum="1a5d44f09179379849d7f9111d220af9"/>
+  <file name="xrowMetadataShareResolverTest.php" path="/tests" md5sum="2a1ab6c108fec38bbb85831bd92f51a3"/>
+  <file name="xrowMetadataShareTemplatesTest.php" path="/tests" md5sum="c0d1565147a31eeb7f6623a936c2a467"/>
+  <file name="xrowMetadataShareTest.php" path="/tests" md5sum="051d4abf6929f963ec1b8f9fcf02e5ec"/>
+  <file name="xrowmetadataTranslationFilesTest.php" path="/tests" md5sum="3ec5f14b47bde643893b4d0da7402553"/>
   <file name="xrowmetadata_class_package_settings_test.php" path="/tests" md5sum="9a6eb93f94f9173fe99e405fdf7363de"/>
   <file name="xrowmetadata_inline_css_test.php" path="/tests" md5sum="5bc79b5eb5d3bd0818259efc06f50433"/>
+  <file name="xrowmetadata_placeholder_test.php" path="/tests" md5sum="3f0f4fd87d6c3a93fe9b861708e2a32c"/>
+  <file name="xrowmetadata_settings_files_test.php" path="/tests" md5sum="a3c2b2d42b6f5d67976da04ad0aa0f54"/>
+  <file name="xrowmetadata_share_test.mjs" path="/tests" md5sum="ef85bb3f6d69e0d2c870d867335dd6a7"/>
   <file name="xrowmetadatalicense_test.php" path="/tests" md5sum="d6bd3758a3a28b1a42e7cf88f7352ecf"/>
   <file name="translations" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="afr-ZA" path="/translations" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
@@ -364,7 +385,7 @@
   <file name="ukr-UA" path="/translations" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="translation.ts" path="/translations/ukr-UA" md5sum="5a93467af6826b0ebbe22984ff333afc"/>
   <file name="untranslated" path="/translations" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="translation.ts" path="/translations/untranslated" md5sum="9cded242256d83c4cd086f54c3170a06"/>
+  <file name="translation.ts" path="/translations/untranslated" md5sum="c4d729686b264bce695535c4e2e34ecf"/>
   <file name="urd-PK" path="/translations" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="translation.ts" path="/translations/urd-PK" md5sum="0a20f15850a5bad3f88e784ec1e90790"/>
   <file name="uzb-UZ" path="/translations" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>

@@ -1,0 +1,21 @@
+/* Share preview tab in admin4: the large and the small card. Every colour, radius and space comes from the --a4-*
+   tokens, so the dark mode follows without a rule of its own.
+   @copyright Copyright CJW Network - Coolscreen.de, JAC Systeme GmbH, Webmanufaktur and Exponential Foundation. All rights reserved.
+   GNU General Public License v2.0 (or any later version) */
+
+.xrowmetadata-share-card {
+  max-width: 32rem;
+  overflow: hidden;
+}
+.xrowmetadata-share-card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 var(--a4-space-3);
+  border-radius: var(--a4-radius-s);
+  background: var(--a4-soft);
+}
+.xrowmetadata-share-card > p,
+.xrowmetadata-share-card > h4 { margin: 0 0 var(--a4-space-2); overflow-wrap: anywhere; }
+.xrowmetadata-share-card.is-small { max-width: 20rem; }
+.xrowmetadata-share-card.is-small > img { width: 64px; }

@@ -130,6 +130,16 @@ Everything else is in [doc/licenses.md](doc/licenses.md): levels and
 precedence, the catalogue and how to refresh it, settings, output formats, the
 HTTP header and caching, troubleshooting.
 
+# Share metadata
+
+The page head prints the Open Graph and Twitter card tags from one template,
+`design:xrowmetadata/share_head.tpl`, with a configurable fallback order for
+title, description and image (`[ShareSettings]` in `xrowmetadata.ini`).
+Sources, tokens, per-class sections, image rules, the default image, including
+the template in a design and overriding one value for one page are in
+[doc/share.md](doc/share.md). In admin4 the tab "Share preview" shows both link
+cards and their warnings (see [doc/share.md](doc/share.md)).
+
 # Packages and installers
 
 A package export and import of a class keeps the class-level settings of its

@@ -1,16 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension name="ezwebin">
-  <file name=".github" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="FUNDING.yml" path="/.github" md5sum="a65c763ef0340e232cfe8c274f56fca0"/>
-  <file name="LICENSE" md5sum="eee5f9135e5b658adce09e7e046c881f"/>
+  <file name="LICENSE" md5sum="31edaf5306fca44abdee480a52578f64"/>
   <file name="README" md5sum="d41d8cd98f00b204e9800998ecf8427e"/>
   <file name="autoloads" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="ezarchive.php" path="/autoloads" md5sum="9e27c47afc854095d38a551fa1e90f4e"/>
-  <file name="ezkeywordlist.php" path="/autoloads" md5sum="bf07516b9ce350b30fc39a1246618819"/>
-  <file name="ezpagedata.php" path="/autoloads" md5sum="6ef3e3b67e716486b5047036473367b2"/>
-  <file name="eztagcloud.php" path="/autoloads" md5sum="e6ae0f73f6bf1daea70d5284947e6d30"/>
-  <file name="eztemplateautoload.php" path="/autoloads" md5sum="732f737a4485f47a8220d924d5c32880"/>
-  <file name="composer.json" md5sum="507b483f9ff41b04242cd43a6a0c67ec"/>
+  <file name="ezarchive.php" path="/autoloads" md5sum="320f19c663748fba47dac0ddae53ee1e"/>
+  <file name="ezkeywordlist.php" path="/autoloads" md5sum="bd2fadee5531f5a1a030d7ca892fee54"/>
+  <file name="ezpagedata.php" path="/autoloads" md5sum="a27de1d20cdf902eaca6e3d70e886a79"/>
+  <file name="eztagcloud.php" path="/autoloads" md5sum="ba2825ff9339e9c625c6d60817c8879a"/>
+  <file name="eztemplateautoload.php" path="/autoloads" md5sum="58ef6351d7f4b3675275113f1346f395"/>
+  <file name="composer.json" md5sum="f4bf115def65fe8d2ba23d2033c653ed"/>
   <file name="design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="ezwebin" path="/design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="images" path="/design/ezwebin" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
@@ -355,8 +353,8 @@
   <file name="form.tpl" path="/design/ezwebin/templates/content/collectedinfo" md5sum="f3a2d8c86d14ae61c4e81c00c7eafcb0"/>
   <file name="poll.tpl" path="/design/ezwebin/templates/content/collectedinfo" md5sum="17b589ceafee84c26162bd14e64eccb8"/>
   <file name="collectedinfomail" path="/design/ezwebin/templates/content" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="feedback.tpl" path="/design/ezwebin/templates/content/collectedinfomail" md5sum="61222834acc92c29e4b6286ba65d17e4"/>
-  <file name="form.tpl" path="/design/ezwebin/templates/content/collectedinfomail" md5sum="4db440602ff4587652bcb6a5b916b4dd"/>
+  <file name="feedback.tpl" path="/design/ezwebin/templates/content/collectedinfomail" md5sum="483144e2a9e1bfabdf6bf7852c620202"/>
+  <file name="form.tpl" path="/design/ezwebin/templates/content/collectedinfomail" md5sum="1a40b74249b1468ab5023b7617222ef0"/>
   <file name="datatype" path="/design/ezwebin/templates/content" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="edit" path="/design/ezwebin/templates/content/datatype" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="ezdate.tpl" path="/design/ezwebin/templates/content/datatype/edit" md5sum="60975e7efa7dabd64988d1104f6af7ba"/>
@@ -485,7 +483,7 @@
   <file name="forgotpassword.tpl" path="/design/ezwebin/templates/user" md5sum="e3b3f09a94ac867303364593c0d34240"/>
   <file name="login.tpl" path="/design/ezwebin/templates/user" md5sum="4c8c6c961b98c966471f1865ef6c2c41"/>
   <file name="password.tpl" path="/design/ezwebin/templates/user" md5sum="1b6f1cb2628c8c251ed3bc14c6acebe3"/>
-  <file name="register.tpl" path="/design/ezwebin/templates/user" md5sum="1c8d40bc54422356c1a5e1233d3a4d1c"/>
+  <file name="register.tpl" path="/design/ezwebin/templates/user" md5sum="2a8423bdbd64affc63fe6e79e9288f65"/>
   <file name="success.tpl" path="/design/ezwebin/templates/user" md5sum="440184b32270cd8822b47b4f2d4619bf"/>
   <file name="doc" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="changelogs" path="/doc" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
@@ -510,9 +508,12 @@
   <file name="CHANGELOG-6.0.29-to-6.0.30" path="/doc/changelogs/6.0" md5sum="6afa00bda5331d0d5ec398b9c1f4c3b4"/>
   <file name="CHANGELOG-6.0.30-to-6.0.31" path="/doc/changelogs/6.0" md5sum="109e42db2a5c88f729698958d4524210"/>
   <file name="CHANGELOG-6.0.31-to-6.0.32" path="/doc/changelogs/6.0" md5sum="b779ce5e0eb5b8318c9f8861ed80aee1"/>
+  <file name="CHANGELOG-6.0.32-to-6.0.33" path="/doc/changelogs/6.0" md5sum="43a03c379a3bba6b915b07772b0d0f4a"/>
+  <file name="CHANGELOG-6.0.33-to-6.0.34" path="/doc/changelogs/6.0" md5sum="ce7bd54b706395dcd28e9a4c9343f876"/>
+  <file name="CHANGELOG-6.0.34-to-6.0.35" path="/doc/changelogs/6.0" md5sum="1832fc27342ddd9002988ad2318ebee4"/>
   <file name="release-overview" path="/doc" md5sum="fb82a4d6443f2a555949e0d532ac7be1"/>
-  <file name="extension.xml" md5sum="0b0d031342135c9afa1b8a35edcd5033"/>
-  <file name="ezinfo.php" md5sum="1b489fd623840bac90dbde97b65d9469"/>
+  <file name="extension.xml" md5sum="063584fd9906a439a3faaaccaaf1ce9d"/>
+  <file name="ezinfo.php" md5sum="3fa647fbe69ddd200dc3841bc0a65236"/>
   <file name="packages" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="article-1.0-1.ezpkg" path="/packages" md5sum="f97ea3180f7a432577609869f80cd1d2"/>
   <file name="article_main_page-1.0-1.ezpkg" path="/packages" md5sum="5f3c9ea5857d7772bc1c8adeb08f78fd"/>

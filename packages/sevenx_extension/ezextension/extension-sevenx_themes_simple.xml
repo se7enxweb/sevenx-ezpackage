@@ -2,7 +2,7 @@
 <extension name="sevenx_themes_simple">
   <file name="LICENSE" md5sum="eb723b61539feef013de476e68b5c50a"/>
   <file name="LICENSE.md" md5sum="997952899e23a7b668a65e47efa9763e"/>
-  <file name="composer.json" md5sum="e5a046010096dfef51c6aff9d2a3f320"/>
+  <file name="composer.json" md5sum="29be1ce8aee40f5ec8c2d694948c7dd6"/>
   <file name="design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="simple" path="/design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="images" path="/design/simple" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
@@ -192,7 +192,7 @@
   <file name="view" path="/design/simple/templates/node" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="sitemap.tpl" path="/design/simple/templates/node/view" md5sum="54e9cf2ddf3daad1b2413c8032de7b54"/>
   <file name="page_footer.tpl" path="/design/simple/templates" md5sum="d7611f4f0142fbb43001c7009235f3f9"/>
-  <file name="page_head.tpl" path="/design/simple/templates" md5sum="6123f380bb80e7a9296315f7b68f4c1c"/>
+  <file name="page_head.tpl" path="/design/simple/templates" md5sum="326fe7d618a5a678f9024e377f1d076c"/>
   <file name="page_head_script.tpl" path="/design/simple/templates" md5sum="1171b8db32db4757796fc72ac91d4fbd"/>
   <file name="page_head_style.tpl" path="/design/simple/templates" md5sum="800e272993ef5d92596e979977168d36"/>
   <file name="page_header.tpl" path="/design/simple/templates" md5sum="871323f4ec804ee884244e0c1caefc99"/>
@@ -213,8 +213,8 @@
   <file name="userregister.tpl" path="/design/simple/templates/shop" md5sum="c2f2ed109a7d9743c99827a6a162b5a7"/>
   <file name="user" path="/design/simple/templates" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="login.tpl" path="/design/simple/templates/user" md5sum="83bacd09676e171000093e761a056fd1"/>
-  <file name="extension.xml" md5sum="7982bcb07e7364cfe05489787c486a3f"/>
-  <file name="ezinfo.php" md5sum="3e43162c597b5158273735b80a1e2bba"/>
+  <file name="extension.xml" md5sum="ffea9b138ebd0aa9f8af6906163bf16c"/>
+  <file name="ezinfo.php" md5sum="6c3dbda89e2033e07c52feae73e0a6db"/>
   <file name="packages" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="article-1.0-1.ezpkg" path="/packages" md5sum="f97ea3180f7a432577609869f80cd1d2"/>
   <file name="article_main_page-1.0-1.ezpkg" path="/packages" md5sum="5f3c9ea5857d7772bc1c8adeb08f78fd"/>
@@ -246,6 +246,7 @@
   <file name="site" path="/settings/siteaccess" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="ezjscore.ini" path="/settings/siteaccess/site" md5sum="b466d5f95e49bf7e0cf4904c5cad7d13"/>
   <file name="override.ini.append.php" path="/settings/siteaccess/site" md5sum="0e86dcbf99d326a22920a681bfcce51b"/>
+  <file name="xrowmetadata.ini.append.php" path="/settings" md5sum="2b982c48f4b9dc8053aa45192ae8c79f"/>
   <file name="translations" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="cro-HR" path="/translations" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="translation.ts" path="/translations/cro-HR" md5sum="dc4a850da9c9c2952f22a3cbf1cca530"/>

@@ -24,13 +24,8 @@
 {def $meta = metadata( $module_result_node_id ) }{if $meta}{if $meta.title}
 
     <title>{$meta.title|wash}</title>
-
-    <meta property="og:title" content="{$meta.title|wash}">
-    <meta name="twitter:title" content="{$meta.title|wash}">{else}
+    {else}
     <title>{$site_title}</title>
-
-    <meta property="og:title" content="{$site_title}">
-    <meta name="twitter:title" content="{$site_title}">
     {/if}
     {if $meta.keywords}
 
@@ -38,32 +33,15 @@
     {if $meta.description}
 
     <meta name="description" content="{$meta.description|wash}" >
-    <meta property="og:description" content="{$meta.description|wash}">
-    <meta name="twitter:description" content="{$meta.description|wash}">{else}
+    {else}
     <meta name="description" content="{$desc|wash}" >
-    <meta property="og:description" content="{$desc|wash}">
-    <meta name="twitter:description" content="{$desc|wash}">
     {/if}
-    <meta property="og:type" content="website" >
-
-    <meta property="og:url" content="https://{ezsys('hostname')}/{$site.uri.original_uri}" >
-    <meta property="og:image" content="https://{ezsys('hostname')}{"images/favicon/favicon-banner.png"|ezdesign(no)}" >
-    <meta property="og:site_name" content="{ezini( 'SiteSettings', 'SiteName', 'site.ini')}" >
-    <meta property="twitter:image" content="https://{ezsys('hostname')}{"images/favicon/favicon-banner.png"|ezdesign(no)}" >
     {else}
 
     <title>{$site_title}</title>
 
-    <meta property="og:title" content="{$site_title}">
-    <meta name="twitter:title" content="{$site_title}">
-    <meta name="description" content="{$desc|wash}" >
-    <meta property="og:description" content="{$desc|wash}">
-    <meta name="twitter:description" content="{$desc|wash}">
-    <meta property="og:type" content="website" >
-    <meta property="og:url" content="https://{ezsys('hostname')}/{$site.uri.original_uri}" >
-    <meta property="og:image" content="https://{ezsys('hostname')}{"images/favicon/favicon-banner.png"|ezdesign(no)}" >
-    <meta property="og:site_name" content="{ezini( 'SiteSettings', 'SiteName', 'site.ini')}" >
-    <meta property="twitter:image" content="https://{ezsys('hostname')}{"images/favicon/favicon-banner.png"|ezdesign(no)}" >{* foreach $site.meta as $key => $item }<meta name="{$key|wash}" content="{$item|wash}" >{/foreach *}{/if}
+    <meta name="description" content="{$desc|wash}" >{/if}
+    {include uri='design:xrowmetadata/share_head.tpl' node=$module_result_node_id page_title=$site_title}
     {section show=and(is_set($#Header:extra_data),is_array($#Header:extra_data))}
       {section name=ExtraData loop=$#Header:extra_data}
 

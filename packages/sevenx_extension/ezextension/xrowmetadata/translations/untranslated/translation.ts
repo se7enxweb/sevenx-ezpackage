@@ -469,4 +469,95 @@
         <translation type="unfinished"></translation>
     </message>
 </context>
+<context>
+    <name>extension/xrowmetadata/share</name>
+    <message>
+        <source>E-mail</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mastodon</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bluesky</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LinkedIn</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Your Mastodon instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Link copied</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid instance name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Share preview</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preview of the link card shown when this page is shared</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Language of this view: %language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Large card</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Small card</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No image: add an image attribute or set a default image.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Default image in use: add an image to this page.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No description: fill the summary or description attribute.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Title too long: it was cut. Shorten the title.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Description too long: it was cut. Shorten the text.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
 </TS>

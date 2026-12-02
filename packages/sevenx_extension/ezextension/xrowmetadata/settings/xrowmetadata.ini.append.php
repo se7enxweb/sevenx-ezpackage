@@ -38,6 +38,85 @@ ThumbnailAlias=small
 # Empty: https:// and [SiteSettings] SiteURL.
 SiteURL=
 
+[ShareSettings]
+# The title, description, image and card printed in the page head for
+# sharing (Open Graph, Twitter card) by design:xrowmetadata/share_head.tpl.
+# enabled: the head template prints the tags; anything else: it prints nothing.
+Enabled=enabled
+
+# Where the title comes from, tried in this order, the first non-empty wins.
+# A source is an attribute identifier of the shown class, or one of:
+# metadata.title, metadata.description, metadata.image (the metadata
+# attribute), name (the object name), page_title (the value the design
+# passes), site.name (site.ini [SiteSettings] SiteName), site.description
+# ([SiteSettings] MetaDataArray[description], else SiteDescription).
+# An unknown source or a missing attribute is skipped, never an error.
+TitleSources[]
+TitleSources[]=metadata.title
+TitleSources[]=name
+TitleSources[]=site.name
+
+# Where the description comes from (same rules as TitleSources).
+DescriptionSources[]
+DescriptionSources[]=metadata.description
+DescriptionSources[]=site.description
+
+# Where the image comes from, in this order. An ezimage attribute is an
+# image; an object relation (list) is the image of its first related object.
+ImageSources[]
+ImageSources[]=metadata.image
+
+# The image alias printed (an existing alias, scaled down to 1200 wide).
+ImageAlias=opengraph
+
+# Images narrower than this (pixels) are skipped: too small for the large card.
+MinImageWidth=600
+
+# The image used when no source has one: a path in the design (images/...)
+# with its size and MIME type. Empty: none.
+DefaultImage=
+DefaultImageWidth=
+DefaultImageHeight=
+DefaultImageType=
+
+# Or an image attribute of the object with this remote id. Empty: none.
+DefaultImageRemoteID=
+
+# Or the name of an INI value that holds that remote id, as file;section;key
+# (menu.ini;SiteInfo;RemoteID). Empty: none.
+DefaultImageRemoteIDSetting=
+
+# The attribute of the default object that holds the image.
+DefaultImageAttribute=site_opengraph_image
+
+# og:type is "article" for these class identifiers, "website" otherwise.
+ArticleClasses[]
+
+# The preview tab warns above these lengths (characters); the printed
+# description is cut at MaxDescriptionLength on a word boundary.
+MaxTitleLength=70
+MaxDescriptionLength=200
+
+# summary_large_image, or summary; without a printed image the card is summary.
+TwitterCard=summary_large_image
+
+# The share links offered by share_links.tpl, in this order:
+# email, mastodon, bluesky, linkedin, copy.
+Networks[]
+Networks[]=email
+Networks[]=mastodon
+Networks[]=bluesky
+Networks[]=linkedin
+Networks[]=copy
+
+# Per class, a section [ShareClass_<class identifier>] replaces the list of
+# the same name for that class only, for example:
+#   [ShareClass_article]
+#   TitleSources[]
+#   TitleSources[]=share_title
+#   TitleSources[]=metadata.title
+#   TitleSources[]=name
+
 [LicenseSettings]
 # The content license of a page: chosen per object in the metadata attribute
 # (when the class allows it), else the class attribute's default license,

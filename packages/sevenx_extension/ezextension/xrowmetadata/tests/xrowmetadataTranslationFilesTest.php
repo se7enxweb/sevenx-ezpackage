@@ -39,6 +39,21 @@ class xrowmetadataTranslationFilesTest extends TestCase
             $this->checkFile( $args[0] );
     }
 
+    public function testUntranslatedSourceHasEveryShareText()
+    {
+        $tpl = file_get_contents( dirname( __DIR__ ) . '/design/standard/templates/xrowmetadata/share_links.tpl' );
+        preg_match_all( "/'([^']+)'\\|i18n\\( 'extension\\/xrowmetadata\\/share'/", $tpl, $m );
+        $this->assertNotEmpty( $m[1], 'share_links.tpl has no i18n texts' );
+        $doc = new DOMDocument();
+        $this->assertTrue( @$doc->load( dirname( __DIR__ ) . '/translations/untranslated/translation.ts' ) );
+        $xpath = new DOMXPath( $doc );
+        foreach ( array_unique( $m[1] ) as $text )
+        {
+            $found = $xpath->query( '/TS/context[name="extension/xrowmetadata/share"]/message[source=' . "'" . $text . "'" . ']' );
+            $this->assertSame( 1, $found->length, "'$text' missing in untranslated/translation.ts" );
+        }
+    }
+
     protected function checkFile( $file )
     {
         $doc = new DOMDocument();

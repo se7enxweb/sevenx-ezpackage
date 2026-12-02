@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/xrowmetadata",
     "description": "Add SEO Meta Data to content objects also provides sitemap capabilities to Exponential",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -24,12 +24,13 @@
         }
     ],
     "require": {
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "replace": {
         "netgen/xrowmetadata": "3.0.2"
     },
     "extra": {
+        "exponential-extension-name": "xrowmetadata",
         "ezpublish-legacy-extension-name": "xrowmetadata"
     }
 }

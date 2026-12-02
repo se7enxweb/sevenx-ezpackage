@@ -21,3 +21,9 @@ $eZTemplateOperatorArray[] = array(
     'class' => 'xrowMetaDataLicensePickerOperator' ,
     'operator_names' => array( 'xrowmetadata_license_enabled', 'xrowmetadata_license_choices', 'xrowmetadata_license_info', 'xrowmetadata_license_inherited', 'xrowmetadata_license_class_settings' )
 );
+// share_metadata( $node, hash( 'page_title', ... ) ): title, description, image, type, url, locale, card, warnings
+$eZTemplateOperatorArray[] = array(
+    'script' => 'extension/xrowmetadata/autoloads/xrowmetadatashareoperator.php' ,
+    'class' => 'xrowMetadataShareOperator' ,
+    'operator_names' => array( 'share_metadata' )
+);
