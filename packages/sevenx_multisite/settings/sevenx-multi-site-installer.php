@@ -112,6 +112,8 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             // anyway; an extension that configures the Oracle connection goes before it.
             'ezoracle',
             'ezoe',
+            // The Tiptap online editor for ezxmltext fields, switchable with the Online Editor (PHP 8.0 and later).
+            'exp_oe_tiptap',
             // Cross site request forgery protection for every posted form. It
             // has been active on the installation all along and was never in
             // this list, so a reinstall switched it off.
@@ -163,6 +165,15 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             // request-shield in front of the site (Setup > Request shield); it filters once config.php loads its
             // hook, which config.php-RECOMMENDED does (extension/exp_request_shield/INSTALL.md).
             'exp_request_shield',
+            // The App Store of the administration (its tab after Setup; appstore/read and appstore/install, which the
+            // Administrator role has through */*). It installs apps with ezupdate (Composer) or git_manager.
+            // tron, the MCP server layer: an AI agent works as a real user, through a token of its own, every call audited.
+            // Exponential Code, the code and template workbench (visual/code), with its browser libraries first (PHP 8.0 and
+            // later). Its terminal is off unless code.ini [ShellSettings] Shell=enabled; demo mode makes it read-only.
+            'exp_app_store',
+            'tron',
+            'exponential_editor_assets',
+            'exp_code',
             'expchangeclass',
             // Changes the owner of an object or of a whole subtree (module owner: change, subtree); the
             // Administrator role has it through */*.
