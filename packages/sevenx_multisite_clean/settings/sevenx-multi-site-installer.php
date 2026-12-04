@@ -174,6 +174,9 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             'tron',
             'exponential_editor_assets',
             'exp_code',
+            // sevenx_smarty, the Smarty extension (the kernel's composer.json requires it). On Exponential 6.0.15 the
+            // engine is the kernel's (lib/smarty) and the extension adds no classes; .stpl templates work either way.
+            'sevenx_smarty',
             'expchangeclass',
             // Changes the owner of an object or of a whole subtree (module owner: change, subtree); the
             // Administrator role has it through */*.
