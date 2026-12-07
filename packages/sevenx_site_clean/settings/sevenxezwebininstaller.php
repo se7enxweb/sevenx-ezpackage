@@ -2502,6 +2502,10 @@ class SevenxeZWebinInstaller extends eZSiteInstaller
         $res = false;
         foreach ( $sqlMap[$engine] as $sqlFile )
         {
+            // only the files the extension ships: insertFile() writes "File not found" into the install log for
+            // every name it is given that is not there (tron ships sql/<engine>/schema.sql and no mysql.sql)
+            if ( !is_file( $sqlPath . '/' . $sqlFile ) )
+                continue;
             $res = $db->insertFile( $sqlPath, $sqlFile, false );
             if ( $res )
             {
@@ -2522,13 +2526,13 @@ class SevenxeZWebinInstaller extends eZSiteInstaller
             foreach ( $dataFiles as $dataFile )
             {
                 $dataPath = $basePath . '/sql/' . $sqlDir;
-                $res = $db->insertFile( $dataPath, $dataFile, false );
+                $res = is_file( $dataPath . '/' . $dataFile ) && $db->insertFile( $dataPath, $dataFile, false );
                 if ( $res )
                 {
                     break;
                 }
                 $dataPath = $basePath . '/sql/common';
-                $res = $db->insertFile( $dataPath, $dataFile, false );
+                $res = is_file( $dataPath . '/' . $dataFile ) && $db->insertFile( $dataPath, $dataFile, false );
                 if ( $res )
                 {
                     break;
