@@ -39,9 +39,6 @@
     <item type="ezextension"
           filename="extension-sevenx_themes_simple"
           sub-directory="ezextension" />
-    <item type="ezextension"
-          filename="extension-xrowmetadata"
-          sub-directory="ezextension" />
   </install>
   <uninstall>
     <item type="ezextension"
@@ -49,9 +46,6 @@
           sub-directory="ezextension" />
     <item type="ezextension"
           filename="extension-sevenx_themes_simple"
-          sub-directory="ezextension" />
-    <item type="ezextension"
-          filename="extension-xrowmetadata"
           sub-directory="ezextension" />
   </uninstall>
 </package>
