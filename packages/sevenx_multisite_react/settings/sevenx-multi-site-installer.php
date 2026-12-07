@@ -4529,12 +4529,13 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $this->reactSSREnableGraphQL();
         if ( !is_dir( $ssr ) )
         {
-            $this->reactSSRSay( 'sevenx_themes_react is not installed (' . $extension . ' is missing). The site serves the media design through PHP. Install the extension (composer require se7enxweb/sevenx-themes-react, or a clone of https://github.com/se7enxweb/sevenx_themes_react into extension/sevenx_themes_react), then build its SSR service: cd extension/sevenx_themes_react/ssr && npm run deps && npm run build' );
+            $this->reactSSRSay( 'sevenx_themes_react is not installed (' . $extension . ' is missing). The site serves the media design through PHP. Install the extension (composer require se7enxweb/sevenx-themes-react:~0.0.1.2, or a clone of https://github.com/se7enxweb/sevenx_themes_react into extension/sevenx_themes_react), then build its SSR service: cd extension/sevenx_themes_react/ssr && npm run deps && npm run build' );
             return true;
         }
         @set_time_limit( 0 );
         $built = false;
         $canExec = function_exists( 'exec' ) && !in_array( 'exec', array_map( 'trim', explode( ',', (string)ini_get( 'disable_functions' ) ) ), true );
+        $this->reactSSRWriteSiteConfig( $extension, $siteaccess, $canExec );
         // EXP_REACT_SSR_NO_NPM=1 skips the build (the prebuilt bundle is used), as on a server without Node.js.
         $npm = ( $canExec && !getenv( 'EXP_REACT_SSR_NO_NPM' ) ) ? $this->reactSSRFindNpm() : '';
         if ( $npm !== '' )
@@ -4593,6 +4594,35 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
                 $enabled[] = basename( $dir );
         }
         $this->reactSSRSay( 'GraphQL switched on for: ' . ( $enabled ? implode( ', ', $enabled ) : 'no siteaccess' ) );
+    }
+
+    /*!
+     ssr/site.config.json (site name, menus, home node: read by the service at run time) is written from the settings
+     of the public siteaccess by the extension's exp:react:config (sevenx_themes_react 0.0.1.1 and later).
+    */
+    function reactSSRWriteSiteConfig( $extension, $siteaccess, $canExec )
+    {
+        $script = $extension . '/bin/php/reactconfig.php';
+        if ( !is_file( $script ) )
+        {
+            $this->reactSSRSay( 'sevenx_themes_react has no exp:react:config (older than 0.0.1.1): ssr/site.config.json stays as shipped.' );
+            return;
+        }
+        $php = ( php_sapi_name() === 'cli' && PHP_BINARY !== '' ) ? PHP_BINARY : ( is_file( PHP_BINDIR . '/php' ) ? PHP_BINDIR . '/php' : 'php' );
+        $command = 'cd ' . escapeshellarg( eZSys::rootDir() ) . ' && ' . escapeshellarg( $php ) . ' '
+                 . escapeshellarg( eZExtension::baseDirectory() . '/sevenx_themes_react/bin/php/reactconfig.php' )
+                 . ' --siteaccess=' . escapeshellarg( $siteaccess ) . ' 2>&1';
+        if ( !$canExec )
+        {
+            $this->reactSSRSay( 'Write the SSR site configuration later: ' . $command );
+            return;
+        }
+        $output = array();
+        $status = 1;
+        exec( $command, $output, $status );
+        $this->reactSSRSay( $status === 0
+            ? 'SSR site configuration written for siteaccess ' . $siteaccess . ' (ssr/site.config.json).'
+            : 'exp:react:config failed (exit ' . $status . '): ' . implode( ' | ', array_slice( $output, -3 ) ) );
     }
 
     function reactSSRSay( $message )
