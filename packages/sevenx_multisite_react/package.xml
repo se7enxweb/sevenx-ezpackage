@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package version="6.0.15-0"
+         development="false"
+         is_active="true"
+         install_type="import">
+  <name>sevenx_multisite_react</name>
+  <summary>MultiSite Default Installation (React media design)</summary>
+  <description>The 7x MultiSite Default Installation Package provides for the files required by the CMS solution with Exponential. It contains templates and settings that meets the most common requirements for content management systems. This variant serves the public site with the design react_media of the extension sevenx_themes_react: pages rendered by a Node.js server-side rendering service, with the media design rendered by PHP as the fallback.</description>
+  <vendor>7x</vendor>
+  <type value="site" />
+  <ezpublish>
+    <version>6.0.15-stable</version>
+    <named-version>6.0</named-version>
+  </ezpublish>
+  <maintainers>
+    <maintainer>
+      <name>Administrator User</name>
+      <email>nospam@se7enx.com</email>
+      <role>lead</role>
+    </maintainer>
+  </maintainers>
+  <packaging>
+    <timestamp>1705211779</timestamp>
+    <host>packages.se7enx.com</host>
+  </packaging>
+  <documents>
+    <document mime-type="text/plain"
+              name="LICENCE" />
+  </documents>
+  <changelog>
+    <entry person="Administrator User"
+           email="nospam@se7enx.com"
+           release="1">
+      <change>Creation of package.</change>
+    </entry>
+  </changelog>
+  <simple-files />
+  <files>
+    <collection name="default">
+      <file-list type="thumbnail"
+                 variable-name="thumbnail">
+        <file name="thumbnail.png"
+              md5sum="77a7bc0cc6e1e5138ca7a6e39a130307" />
+      </file-list>
+      <file-list type="image"
+                 variable-name="image">
+        <file name="logo.png"
+              md5sum="999280c75d36e8e24477c223a3230906" />
+      </file-list>
+     </collection>
+  </files>
+  <version>
+    <number>6.0</number>
+    <release>15-stable</release>
+  </version>
+  <licence>GPL</licence>
+  <state>stable</state>
+  <dependencies>
+    <provides />
+    <requires>
+      <require type="ezpackage"
+               name="sevenx_classes"
+               min-version="5.1" />
+      <require type="ezpackage"
+               name="sevenx_multisite_democontent"
+               min-version="5.1" />
+      <require type="ezpackage"
+               name="sevenx_design_blue"
+               min-version="5.1" />
+    </requires>
+    <obsoletes />
+    <conflicts />
+  </dependencies>
+  <settings>
+    <settings-file filename='ini-site.php'/>
+    <settings-file filename='ini-admin.php'/>
+    <settings-file filename='ini-common.php'/>
+    <settings-file filename='sevenx-multi-site-installer.php'/>
+    <settings-file filename='install-scripts.php'/>
+    <settings-file filename='roles.php'/>
+    <settings-file filename='preferences.php'/>
+  </settings>
+  <install />
+  <uninstall />
+</package>
