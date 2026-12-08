@@ -350,7 +350,7 @@
     <number>6.0</number>
     <release>15-stable</release>
   </version>
-  <licence>GPL</licence>
+  <licence>GPL-2.0-or-later</licence>
   <state>stable</state>
   <dependencies>
     <provides>
