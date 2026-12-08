@@ -234,7 +234,12 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="1" name="1 column" identifier="1" priority="1"/>
+          <option id="2" name="2 columns" identifier="2" priority="2"/>
+          <option id="3" name="3 columns" identifier="3" priority="3"/>
+          <option id="4" name="4 columns" identifier="4" priority="4"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="sckenhancedselection" required="true" searchable="false" information-collector="false" translatable="true">
@@ -252,7 +257,13 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="1" name="Standard" identifier="standard" priority="1"/>
+          <option id="2" name="Standard with intro" identifier="standard_with_intro" priority="2"/>
+          <option id="3" name="Line" identifier="line" priority="3"/>
+          <option id="4" name="List" identifier="listitem" priority="4"/>
+          <option id="5" name="Overlay" identifier="overlay" priority="5"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezobjectrelation" required="false" searchable="false" information-collector="false" translatable="true">
