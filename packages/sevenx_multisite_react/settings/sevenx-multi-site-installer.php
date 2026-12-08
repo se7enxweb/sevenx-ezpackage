@@ -5975,6 +5975,7 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $settings[] = $this->commonHttpCacheINISettings();
         $settings[] = $this->commonOverrideINISettings();
         $settings[] = $this->commonForumINISettings();
+        $settings[] = $this->commonShopINISettings();
         $settings[] = $this->commonOEAttributesINISettings();
         $settings[] = $this->commonXMLINISettings();
         // sevenx_authentication_2fa: required for Administrator users and Editors, a choice for everyone else, with a
@@ -6923,6 +6924,24 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             'name' => 'forum.ini', 
             'reset_arrays' => false, 
             'settings' => $settings 
+        );
+    }
+
+    /**
+     * The shop of a 7x site is served at /shop/cart/: every redirect, form
+     * action and basket link follows shop.ini [BasketSettings] BasketViewName,
+     * and /shop/basket/ keeps resolving for existing links and bookmarks.
+     */
+    function commonShopINISettings()
+    {
+        return array(
+            'name' => 'shop.ini',
+            'reset_arrays' => false,
+            'settings' => array(
+                'BasketSettings' => array(
+                    'BasketViewName' => 'cart',
+                ),
+            ),
         );
     }
 
