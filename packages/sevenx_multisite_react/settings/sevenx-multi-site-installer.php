@@ -4516,7 +4516,9 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
      sevenx_multisite_react: the Node.js server-side rendering (SSR) service of the design react_media.
      1. npm reachable: cd extension/sevenx_themes_react/ssr && npm run deps && npm run build;
      2. otherwise the prebuilt bundle attached to the extension's GitHub release
-        (sevenx_themes_react-ssr-dist-<version>.tar.gz), unpacked only when its .sha256 matches;
+        (sevenx_themes_react-ssr-dist-<version>.tar.gz), unpacked only when its SHA-256 equals the one pinned in
+        ssr/bundle.sha256 of the installed extension (the pin the upgrade step checks too), and marked with it
+        (ssr/dist/.bundle.sha256) so a later upgrade replaces it with the bundle of its own release;
      3. otherwise nothing: react_media falls back to the media design, which PHP renders.
      Never fails the installation; it says what it did and how to run the service.
     */
@@ -4677,21 +4679,22 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             $this->reactSSRSay( 'The version of sevenx_themes_react is unknown; no prebuilt bundle.' );
             return false;
         }
-        $name = 'sevenx_themes_react-ssr-dist-' . $version . '.tar.gz';
-        $url = 'https://github.com/se7enxweb/sevenx_themes_react/releases/download/v' . $version . '/' . $name;
-        $context = stream_context_create( array( 'http' => array( 'timeout' => 60, 'follow_location' => 1, 'user_agent' => 'Exponential installer' ) ) );
-        $sum = @file_get_contents( $url . '.sha256', false, $context );
-        if ( $sum === false || !preg_match( '/^([0-9a-f]{64})\b/i', trim( $sum ), $m ) )
+        // The bundle is accepted only with the SHA-256 pinned in the installed extension (ssr/bundle.sha256 of the
+        // tagged release), never with a checksum fetched from the same place as the bundle itself.
+        $pin = is_file( $ssr . '/bundle.sha256' ) ? trim( (string)file_get_contents( $ssr . '/bundle.sha256' ) ) : '';
+        if ( !preg_match( '/^([0-9a-f]{64})\b/i', $pin, $m ) )
         {
-            $this->reactSSRSay( 'No prebuilt bundle (' . $url . '.sha256 not found).' );
+            $this->reactSSRSay( 'No prebuilt bundle: sevenx_themes_react has no pinned SHA-256 (' . $ssr . '/bundle.sha256, a source checkout).' );
             return false;
         }
         $expected = strtolower( $m[1] );
+        $name = 'sevenx_themes_react-ssr-dist-' . $version . '.tar.gz';
+        $url = 'https://github.com/se7enxweb/sevenx_themes_react/releases/download/v' . $version . '/' . $name;
         $tmp = eZSys::rootDir() . '/var/tmp/sevenx_themes_react-ssr-' . getmypid();
         if ( !is_dir( $tmp ) )
             eZDir::mkdir( $tmp, false, true );
         $archive = $tmp . '/' . $name;
-        $data = @file_get_contents( $url, false, $context );
+        $data = $this->reactSSRDownload( $url );
         if ( $data === false || @file_put_contents( $archive, $data ) === false )
         {
             $this->reactSSRSay( 'The prebuilt bundle could not be downloaded from ' . $url . '.' );
@@ -4699,7 +4702,7 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         }
         if ( !hash_equals( $expected, hash_file( 'sha256', $archive ) ) )
         {
-            $this->reactSSRSay( 'The prebuilt bundle does not match its SHA-256 (' . $expected . '); not unpacked.' );
+            $this->reactSSRSay( 'The prebuilt bundle does not match the pinned SHA-256 (' . $expected . ', ssr/bundle.sha256); not unpacked.' );
             return false;
         }
         // tar when the shell is available (the kernel unregisters the phar stream wrapper), else PharData.
@@ -4765,8 +4768,22 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             $this->reactSSRSay( 'The prebuilt bundle could not be moved to ' . $ssr . '/dist.' );
             return false;
         }
+        // The mark the upgrade step (expReactUpgradeStepSsrBundle) reads: a dist with it is a release bundle, which a
+        // later upgrade replaces; one without it is a local build, which is left alone.
+        if ( @file_put_contents( $ssr . '/dist/.bundle.sha256', $expected . "\n" ) === false )
+            $this->reactSSRSay( 'ssr/dist/.bundle.sha256 could not be written: a later upgrade takes this bundle for a local build and leaves it.' );
         $this->reactSSRSay( 'Prebuilt SSR bundle ' . $version . ' unpacked (SHA-256 verified): ' . $ssr . '/dist/server.js' );
         return true;
+    }
+
+    /*!
+     The body of $url (HTTPS, redirects followed), or false.
+    */
+    function reactSSRDownload( $url )
+    {
+        $context = stream_context_create( array( 'http' => array( 'timeout' => 60, 'follow_location' => 1, 'user_agent' => 'Exponential installer' ) ) );
+        $data = @file_get_contents( $url, false, $context );
+        return ( $data === false || $data === '' ) ? false : $data;
     }
 
     function postInstallEnableSearchStatsOnEverySiteaccess( $params = false )
