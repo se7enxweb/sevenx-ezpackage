@@ -4267,8 +4267,22 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         }
         $siteaccess = $config['siteaccess'] !== null ? $config['siteaccess'] : $this->setting( 'user_siteaccess' );
         eZContentClass::expireCache();
+        // The site's languages first: names and URL aliases of the new content are made in the languages of the site,
+        // not in those of the setup's own siteaccess (whose aliases came out empty)
+        eZContentLanguage::setPrioritizedLanguages( $this->siteLanguageList() );
         $service = new expLayoutsCoreSiteSpecService( array( 'user' => $user, 'channel' => 'cli', 'siteaccess' => $siteaccess ) );
         $result = $service->apply( file_get_contents( $file ), array( 'publish' => $config['publish'] ) );
+        // The URL aliases of what was written, with the sites' prefixes, as the steps before made them for the
+        // package content
+        $written = 0;
+        foreach ( array( 'create', 'update', 'publish' ) as $action )
+            $written += isset( $result['counts'][$action] ) ? (int)$result['counts'][$action] : 0;
+        if ( $written > 0 )
+        {
+            $this->postInstallRegenerateURLAliases();
+            $this->postInstallCreateSitePrefixAliases();
+        }
+        eZContentLanguage::clearPrioritizedLanguages();
         if ( empty( $result['ok'] ) )
         {
             $message = isset( $result['error']['message'] ) ? $result['error']['message'] : 'failed';
