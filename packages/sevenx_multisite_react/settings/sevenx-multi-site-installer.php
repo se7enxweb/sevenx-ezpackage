@@ -4529,6 +4529,7 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $ssr = $extension . '/ssr';
         $siteaccess = $this->setting( 'user_siteaccess' );
         $this->reactSSREnableGraphQL();
+        $this->reactSSREnableApiOperationSets();
         if ( !is_dir( $ssr ) )
         {
             $this->reactSSRSay( 'sevenx_themes_react is not installed (' . $extension . ' is missing). The site serves the media design through PHP. Install the extension (composer require se7enxweb/sevenx-themes-react:~0.0.1.2, or a clone of https://github.com/se7enxweb/sevenx_themes_react into extension/sevenx_themes_react), then build its SSR service: cd extension/sevenx_themes_react/ssr && npm run deps && npm run build' );
@@ -4596,6 +4597,50 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
                 $enabled[] = basename( $dir );
         }
         $this->reactSSRSay( 'GraphQL switched on for: ' . ( $enabled ? implode( ', ', $enabled ) : 'no siteaccess' ) );
+    }
+
+    /*!
+     The API feature sets the SSR service of react_media reads (REST and GraphQL root fields), switched on in the
+     settings of every siteaccess on react_media, as sevenx_themes_react's settings/siteaccess/react/rest.ini.append.php
+     does for a siteaccess named react: view (the status and error page of an address without content), search (the
+     search page), commerce (the basket and the wish list) and editorial (the edit form of an editor's own draft). A
+     page whose set is missing is served by PHP with the media design. A siteaccess that has a rest.ini.append.php
+     already is left alone.
+    */
+    function reactSSREnableApiOperationSets()
+    {
+        $enabled = array();
+        foreach ( glob( 'settings/siteaccess/*/site.ini.append.php' ) ?: array() as $file )
+        {
+            $dir = dirname( $file );
+            $ini = eZINI::instance( 'site.ini.append.php', $dir, null, false, null, true );
+            $design = $ini->hasVariable( 'DesignSettings', 'SiteDesign' ) ? (string)$ini->variable( 'DesignSettings', 'SiteDesign' ) : '';
+            if ( $design !== $this->setting( 'react_site_design' ) || file_exists( $dir . '/rest.ini.append.php' ) )
+                continue;
+            if ( file_put_contents( $dir . '/rest.ini.append.php', self::reactApiOperationSetsINI() ) !== false )
+                $enabled[] = basename( $dir );
+        }
+        $this->reactSSRSay( 'API feature sets ' . implode( ', ', self::reactApiOperationSets() ) . ' switched on for: '
+                          . ( $enabled ? implode( ', ', $enabled ) : 'no siteaccess' ) );
+    }
+
+    /*!
+     The API feature sets a react_media siteaccess needs ([ApiOperationSettings] EnabledSetList[] of rest.ini).
+    */
+    static function reactApiOperationSets()
+    {
+        return array( 'commerce', 'editorial', 'search', 'view' );
+    }
+
+    static function reactApiOperationSetsINI()
+    {
+        $content = "<?php /* #?ini charset=\"utf-8\"?\n"
+                 . "# sevenx_multisite_react: the API feature sets the SSR service of react_media reads (REST and GraphQL root\n"
+                 . "# fields), for this siteaccess only. A page whose set is missing is served by PHP with the media design.\n"
+                 . "[ApiOperationSettings]\nEnabledSetList[]\n";
+        foreach ( self::reactApiOperationSets() as $set )
+            $content .= 'EnabledSetList[]=' . $set . "\n";
+        return $content . "*/ ?>\n";
     }
 
     /*!
@@ -5191,6 +5236,18 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             'name' => 'Member',
             'policies' => array( $infoCollectionPolicy )
         );
+        // The Editor role holds both policies an editor's work on the React site needs, not only the Member role of
+        // the Editors group: info-collection/read for the forms above, and graphql/query for the in-place editing,
+        // which reads the editor's own drafts and edit forms over the session end point <siteaccess>/graphql/query
+        // (the API feature set editorial, reactSSREnableApiOperationSets()). The kernel's setup step adds them too
+        // when a package does not (expEditorPolicies).
+        $roles[] = array(
+            'name' => 'Editor',
+            'policies' => array(
+                array( 'module' => 'graphql', 'function' => 'query' ),
+                $infoCollectionPolicy
+            )
+        );
 
         // sevenx_authentication_2fa (its INSTALL.md, role policies): every role that signs in lets its users manage
         // their own second step (Administrator has */* already). The steps before signing in need no policy: the
@@ -5213,8 +5270,11 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         // PolicyOmitList[] (PolicyOmitListExclude[]=user/register), so visitors can register only with the policy
         // user/register; the kernel's base data has it from 6.0.15 on, an older one does not. cjw_newsletter's
         // subscription form, the configure and unsubscribe links of its mails and the web version of a sent
-        // newsletter are opened by visitors who are not signed in. Each policy is added only when the role lacks it.
-        $anonymousPublicPolicies = array( array( 'module' => 'user', 'function' => 'register' ) );
+        // newsletter are opened by visitors who are not signed in. graphql/query: react_media asks the session end
+        // point <siteaccess>/graphql/query for the visitor's sign-in and registration forms (accountForms). Each
+        // policy is added only when neither the role nor another role of the same users and groups grants it.
+        $anonymousPublicPolicies = array( array( 'module' => 'user', 'function' => 'register' ),
+                                          array( 'module' => 'graphql', 'function' => 'query' ) );
         if ( in_array( 'cjw_newsletter', (array)$this->setting( 'extension_list' ), true ) )
         {
             foreach ( array( 'subscribe', 'configure', 'unsubscribe', 'archive' ) as $newsletterFunction )
@@ -5223,7 +5283,8 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $anonymousMissing = array();
         foreach ( $anonymousPublicPolicies as $anonymousPolicy )
         {
-            if ( !$this->anonymousRoleHasPolicy( $anonymousPolicy['module'], $anonymousPolicy['function'] ) )
+            if ( !$this->anonymousRoleHasPolicy( $anonymousPolicy['module'], $anonymousPolicy['function'] )
+                 && !$this->anonymousGroupsHavePolicy( $anonymousPolicy['module'], $anonymousPolicy['function'] ) )
                 $anonymousMissing[] = $anonymousPolicy;
         }
         if ( $anonymousMissing )
@@ -5251,6 +5312,35 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             $policyFunction = $policy->attribute( 'function_name' );
             if ( $policyModule === '*' || ( $policyModule === $module && ( $policyFunction === '*' || $policyFunction === $function ) ) )
                 return true;
+        }
+        return false;
+    }
+
+    /**
+     * Whether another role assigned to the users and groups the Anonymous role is assigned to grants module/function
+     * already (* / *, module / * or module / function): the visitor has it then. The kernel's setup step counts the
+     * same roles (expAnonymousPublicPolicies::heldAlongside()).
+     */
+    function anonymousGroupsHavePolicy( $module, $function )
+    {
+        $role = eZRole::fetchByName( 'Anonymous' );
+        if ( !is_object( $role ) )
+            return false;
+        $roleID = (int)$role->attribute( 'id' );
+        $rows = eZDB::instance()->arrayQuery( "SELECT DISTINCT b.role_id FROM ezuser_role a, ezuser_role b
+                                               WHERE a.role_id = $roleID AND b.contentobject_id = a.contentobject_id AND b.role_id <> $roleID" );
+        foreach ( (array)$rows as $row )
+        {
+            $other = eZRole::fetch( (int)$row['role_id'] );
+            if ( !is_object( $other ) )
+                continue;
+            foreach ( $other->policyList() as $policy )
+            {
+                $policyModule = $policy->attribute( 'module_name' );
+                $policyFunction = $policy->attribute( 'function_name' );
+                if ( $policyModule === '*' || ( $policyModule === $module && ( $policyFunction === '*' || $policyFunction === $function ) ) )
+                    return true;
+            }
         }
         return false;
     }
