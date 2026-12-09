@@ -50,6 +50,38 @@ the command line (`exp:install --package`, or `Site_package` in `kickstart.ini` 
 download it from the package server. The help pages of an Exponential installation describe every way, including
 an offline install from a local `index.xml`: `doc/help/site-packages/`.
 
+### Building the site from a site spec
+
+The multisite installers (`sevenx_multisite`, `sevenx_multisite_clean`, `sevenx_multisite_react`) can build a
+site from a site spec right after the installation: a JSON file with a content tree, layouts, the rules that show
+them and a few site settings (`extension/explayouts_core/doc/SITE_SPEC.md`). It is the last step of the installer
+(`postInstallApplySiteSpec`); without a spec it does nothing. No AI provider is needed; an assistant may write the
+file, and every spec is checked the same way.
+
+```bash
+EXP_SITE_SPEC=garden.json ./console exp:install --package=sevenx_multisite --apply
+```
+
+or in `kickstart.ini` for the kickstarter:
+
+```ini
+[site_spec]
+# the spec file; a relative path is read from the root of the installation
+File=garden.json
+# true (default): content and layouts are published and rules enabled; false: drafts only
+Publish=true
+# the user the site is built as (default: the administrator of the installation)
+#User=admin
+# the siteaccess the spec's settings go to (default: the site's user siteaccess)
+#Siteaccess=site
+```
+
+The variables `EXP_SITE_SPEC_PUBLISH`, `EXP_SITE_SPEC_USER` and `EXP_SITE_SPEC_SITEACCESS` do the same as `Publish`,
+`User` and `Siteaccess`. The whole spec is checked before anything is written; an invalid spec is reported in the
+setup log and the site stays as installed. Every change is logged in `var/log/site-spec.log`. The same spec can be
+applied (or applied again: a second run changes nothing) at any time with `./console exp:layouts:spec apply <file>
+--publish`.
+
 ## Building
 
 ```bash

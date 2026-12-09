@@ -1581,6 +1581,13 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             array(
                 '_function' => 'raiseTitleFieldMaxLength',
                 '_params' => array()
+            ),
+            // Last: builds the site from a site spec when one is given (EXP_SITE_SPEC, kickstart.ini
+            // [site_spec]); without one it does nothing. After every other step, so a spec that
+            // fails takes nothing of the installation with it.
+            array(
+                '_function' => 'postInstallApplySiteSpec',
+                '_params' => array()
             )
         );
         $this->Steps['post_install'] = $postInstallSteps;
@@ -4194,6 +4201,102 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
                               ( $report['conflict'] ? ', "metadata" of another datatype in ' . implode( ', ', $report['conflict'] ) : '' ), __METHOD__ );
         return true;
     }
+
+    /**
+     * The site spec file to build the site from after the installation, and how: null when none is given.
+     *
+     * The file comes from the environment variable EXP_SITE_SPEC, else from kickstart.ini
+     * [site_spec] File=. A relative path is read from the root of the installation. The other
+     * keys of [site_spec] (and their variables): Publish=true|false (EXP_SITE_SPEC_PUBLISH,
+     * default true: the installed site is built and live), User=<login> (EXP_SITE_SPEC_USER,
+     * default the administrator of the installation), Siteaccess=<name>
+     * (EXP_SITE_SPEC_SITEACCESS, default the user siteaccess; where the spec's settings go).
+     */
+    function siteSpecConfig()
+    {
+        $kickstart = array();
+        if ( file_exists( 'kickstart.ini' ) )
+        {
+            $ini = eZINI::instance( 'kickstart.ini', '.', null, null, null, true );
+            if ( $ini->hasGroup( 'site_spec' ) )
+                $kickstart = $ini->group( 'site_spec' );
+        }
+        $value = function ( $variable, $key ) use ( $kickstart )
+        {
+            $env = getenv( $variable );
+            if ( $env !== false && $env !== '' )
+                return (string)$env;
+            return isset( $kickstart[$key] ) && $kickstart[$key] !== '' ? (string)$kickstart[$key] : null;
+        };
+        $file = $value( 'EXP_SITE_SPEC', 'File' );
+        if ( $file === null )
+            return null;
+        $publish = $value( 'EXP_SITE_SPEC_PUBLISH', 'Publish' );
+        return array(
+            'file' => $file,
+            'publish' => $publish === null || !in_array( strtolower( $publish ), array( '0', 'false', 'no', 'off', 'disabled' ), true ),
+            'user' => $value( 'EXP_SITE_SPEC_USER', 'User' ),
+            'siteaccess' => $value( 'EXP_SITE_SPEC_SITEACCESS', 'Siteaccess' ),
+        );
+    }
+
+    /**
+     * Builds the site from a site spec after the installation (explayouts_core,
+     * extension/explayouts_core/doc/SITE_SPEC.md): content, layouts, rules and settings, as
+     * ./console exp:layouts:spec apply does. Without a spec (siteSpecConfig()) nothing happens.
+     * The spec is checked as a whole before anything is written; every step is logged in
+     * var/log/site-spec.log. Last of the steps: a spec that fails leaves the installation as
+     * it is, and the same spec can be applied again with the console command.
+     */
+    function postInstallApplySiteSpec( $params = false )
+    {
+        $config = $this->siteSpecConfig();
+        if ( $config === null )
+            return true;
+        $file = $config['file'];
+        if ( $file[0] !== '/' )
+            $file = eZSys::rootDir() . '/' . $file;
+        if ( !is_file( $file ) || !is_readable( $file ) )
+        {
+            eZDebug::writeError( 'The site spec file ' . $config['file'] . ' cannot be read; the site is installed without it', __METHOD__ );
+            return false;
+        }
+        // the classes of the extensions this installation activated
+        if ( !class_exists( 'expLayoutsCoreSiteSpecService' ) || !class_exists( 'expLayoutsLayout' ) )
+            ezpAutoloader::updateExtensionAutoloadArray();
+        if ( !class_exists( 'expLayoutsCoreSiteSpecService' ) || !class_exists( 'expLayoutsCoreContentService' ) )
+        {
+            eZDebug::writeError( 'A site spec needs an explayouts_core with site specs (exp:layouts:spec); the site is installed without it', __METHOD__ );
+            return false;
+        }
+        $user = $config['user'] !== null ? eZUser::fetchByName( $config['user'] ) : eZUser::fetch( (int)$this->setting( 'admin_account_id' ) );
+        if ( !$user instanceof eZUser )
+        {
+            eZDebug::writeError( 'The user the site spec is applied as (' . ( $config['user'] !== null ? $config['user'] : 'the administrator' ) . ') does not exist', __METHOD__ );
+            return false;
+        }
+        $siteaccess = $config['siteaccess'] !== null ? $config['siteaccess'] : $this->setting( 'user_siteaccess' );
+        eZContentClass::expireCache();
+        $service = new expLayoutsCoreSiteSpecService( array( 'user' => $user, 'channel' => 'cli', 'siteaccess' => $siteaccess ) );
+        $result = $service->apply( file_get_contents( $file ), array( 'publish' => $config['publish'] ) );
+        if ( empty( $result['ok'] ) )
+        {
+            $message = isset( $result['error']['message'] ) ? $result['error']['message'] : 'failed';
+            foreach ( isset( $result['errors'] ) ? array_slice( $result['errors'], 0, 20 ) : array() as $error )
+                $message .= "\n  " . $error['code'] . ' at ' . $error['path'] . ': ' . $error['message'];
+            foreach ( isset( $result['actions'] ) ? $result['actions'] : array() as $action )
+                if ( $action['action'] === 'failed' )
+                    $message .= "\n  " . $action['kind'] . ' ' . $action['id'] . ': ' . ( isset( $action['detail'] ) ? $action['detail'] : 'failed' );
+            eZDebug::writeError( 'The site spec ' . $config['file'] . ' was not applied completely: ' . $message, __METHOD__ );
+            return false;
+        }
+        $counts = array();
+        foreach ( $result['counts'] as $name => $count )
+            $counts[] = $count . ' ' . $name;
+        eZDebug::writeNotice( 'The site spec ' . $config['file'] . ' is applied' . ( $config['publish'] ? ' and published' : ' as drafts' ) . ': ' . implode( ', ', $counts ), __METHOD__ );
+        return true;
+    }
+
 
     /*!
      Title fields are not cut short: every text line attribute (ezstring) holding a title - title, name, headline,
