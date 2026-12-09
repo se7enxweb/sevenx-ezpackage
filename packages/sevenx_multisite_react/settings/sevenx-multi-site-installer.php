@@ -5270,8 +5270,11 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         // PolicyOmitList[] (PolicyOmitListExclude[]=user/register), so visitors can register only with the policy
         // user/register; the kernel's base data has it from 6.0.15 on, an older one does not. cjw_newsletter's
         // subscription form, the configure and unsubscribe links of its mails and the web version of a sent
-        // newsletter are opened by visitors who are not signed in. Each policy is added only when the role lacks it.
-        $anonymousPublicPolicies = array( array( 'module' => 'user', 'function' => 'register' ) );
+        // newsletter are opened by visitors who are not signed in. graphql/query: react_media asks the session end
+        // point <siteaccess>/graphql/query for the visitor's sign-in and registration forms (accountForms). Each
+        // policy is added only when neither the role nor another role of the same users and groups grants it.
+        $anonymousPublicPolicies = array( array( 'module' => 'user', 'function' => 'register' ),
+                                          array( 'module' => 'graphql', 'function' => 'query' ) );
         if ( in_array( 'cjw_newsletter', (array)$this->setting( 'extension_list' ), true ) )
         {
             foreach ( array( 'subscribe', 'configure', 'unsubscribe', 'archive' ) as $newsletterFunction )
@@ -5280,7 +5283,8 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $anonymousMissing = array();
         foreach ( $anonymousPublicPolicies as $anonymousPolicy )
         {
-            if ( !$this->anonymousRoleHasPolicy( $anonymousPolicy['module'], $anonymousPolicy['function'] ) )
+            if ( !$this->anonymousRoleHasPolicy( $anonymousPolicy['module'], $anonymousPolicy['function'] )
+                 && !$this->anonymousGroupsHavePolicy( $anonymousPolicy['module'], $anonymousPolicy['function'] ) )
                 $anonymousMissing[] = $anonymousPolicy;
         }
         if ( $anonymousMissing )
@@ -5308,6 +5312,35 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             $policyFunction = $policy->attribute( 'function_name' );
             if ( $policyModule === '*' || ( $policyModule === $module && ( $policyFunction === '*' || $policyFunction === $function ) ) )
                 return true;
+        }
+        return false;
+    }
+
+    /**
+     * Whether another role assigned to the users and groups the Anonymous role is assigned to grants module/function
+     * already (* / *, module / * or module / function): the visitor has it then. The kernel's setup step counts the
+     * same roles (expAnonymousPublicPolicies::heldAlongside()).
+     */
+    function anonymousGroupsHavePolicy( $module, $function )
+    {
+        $role = eZRole::fetchByName( 'Anonymous' );
+        if ( !is_object( $role ) )
+            return false;
+        $roleID = (int)$role->attribute( 'id' );
+        $rows = eZDB::instance()->arrayQuery( "SELECT DISTINCT b.role_id FROM ezuser_role a, ezuser_role b
+                                               WHERE a.role_id = $roleID AND b.contentobject_id = a.contentobject_id AND b.role_id <> $roleID" );
+        foreach ( (array)$rows as $row )
+        {
+            $other = eZRole::fetch( (int)$row['role_id'] );
+            if ( !is_object( $other ) )
+                continue;
+            foreach ( $other->policyList() as $policy )
+            {
+                $policyModule = $policy->attribute( 'module_name' );
+                $policyFunction = $policy->attribute( 'function_name' );
+                if ( $policyModule === '*' || ( $policyModule === $module && ( $policyFunction === '*' || $policyFunction === $function ) ) )
+                    return true;
+            }
         }
         return false;
     }

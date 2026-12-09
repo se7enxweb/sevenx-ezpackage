@@ -52,7 +52,22 @@ class TestInstaller extends sevenxMultiSiteInstaller
     function reactSSRSay( $message ) { $this->said[] = $message; }
     function servedSiteaccessList() { return array( 'site', 'admin' ); }
     function twoFactorAuthenticationAvailable() { return false; }
-    function anonymousRoleHasPolicy( $module, $function ) { return true; }
+    /** @var string[] module/function the Anonymous role, and the other roles of its users and groups, grant */
+    public $anonymousHas = array( 'user/register' );
+    public $anonymousGroupsHave = array();
+    function anonymousRoleHasPolicy( $module, $function ) { return in_array( "$module/$function", $this->anonymousHas, true ); }
+    function anonymousGroupsHavePolicy( $module, $function ) { return in_array( "$module/$function", $this->anonymousGroupsHave, true ); }
+}
+
+/** The policies siteRoles() gives a role, as module/function (with " (limited)" for a limited one). */
+function rolePolicies( $installer, $name )
+{
+    $out = array();
+    foreach ( $installer->siteRoles() as $role )
+        if ( $role['name'] === $name )
+            foreach ( $role['policies'] as $policy )
+                $out[] = $policy['module'] . '/' . $policy['function'] . ( empty( $policy['limitation'] ) ? '' : ' (limited)' );
+    return $out;
 }
 
 $failures = 0;
@@ -124,6 +139,19 @@ foreach ( $installer->siteRoles() as $role )
             $editor[] = $policy['module'] . '/' . $policy['function'] . ( empty( $policy['limitation'] ) ? '' : ' (limited)' );
 check( in_array( 'graphql/query', $editor, true ), 'the Editor role gets graphql/query without limitations' );
 check( in_array( 'info-collection/read', $editor, true ), 'the Editor role gets info-collection/read without limitations' );
+
+// 5. The Anonymous role gets graphql/query (the sign-in and registration forms over <siteaccess>/graphql/query),
+//    unless it or another role of the same users and groups grants it already.
+check( in_array( 'graphql/query', rolePolicies( $installer, 'Anonymous' ), true ), 'the Anonymous role gets graphql/query without limitations' );
+check( !in_array( 'user/register', rolePolicies( $installer, 'Anonymous' ), true ), 'a policy the Anonymous role has is not added again' );
+$installer->anonymousHas = array( 'user/register', 'graphql/query' );
+check( !in_array( 'graphql/query', rolePolicies( $installer, 'Anonymous' ), true ), 'no graphql/query when the Anonymous role has it' );
+$installer->anonymousHas = array( 'user/register' );
+$installer->anonymousGroupsHave = array( 'graphql/query' );
+check( !in_array( 'graphql/query', rolePolicies( $installer, 'Anonymous' ), true ), 'no graphql/query when another role of the Anonymous groups has it' );
+$installer->anonymousGroupsHave = array();
+$installer->anonymousHas = array();
+check( count( array_intersect( array( 'user/register', 'graphql/query' ), rolePolicies( $installer, 'Anonymous' ) ) ) === 2, 'an Anonymous role with neither gets both' );
 
 chdir( $previous );
 foreach ( array( 'site', 'eng', 'react', 'admin' ) as $siteaccess )
