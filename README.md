@@ -58,16 +58,34 @@ them and a few site settings (`extension/explayouts_core/doc/SITE_SPEC.md`). It 
 (`postInstallApplySiteSpec`); without a spec it does nothing. No AI provider is needed; an assistant may write the
 file, and every spec is checked the same way.
 
+**Without a spec the step does nothing**: no `EXP_SITE_SPEC` and no `[site_spec] File=` means the site is installed
+exactly as before. A spec is never applied unless you name one.
+
+Each of the three packages ships an example, `site-spec/example.json`: an "Example site" folder below the home
+page of the main website (Fit & Healthy, `"parent": { "remote_id": "media-o-1177" }`, so the pages are part of
+the `site` siteaccess and get its URLs, such as `/site/example-site`) with a News folder, two articles and an
+About page, one layout and the rule that shows it on the new folder. The layout (`example_home`, type `layout_2`)
+has a title, a rich text block and a list of the latest news in its main zone, and takes the header, the footer
+and the pre-footer from the site's shared layouts ("Header / Footer" and "Prefooter") through zone links, as the
+site's own pages do. It uses only the `folder` and `article` classes of `sevenx_classes` and the standard
+blocks, so it applies to a fresh installation of any of the three packages. Name it to try the step:
+
 ```bash
-EXP_SITE_SPEC=garden.json ./console exp:install --package=sevenx_multisite --apply
+EXP_SITE_SPEC=site-spec/example.json ./console exp:install --package=sevenx_multisite --apply
 ```
+
+A relative path is read from the root of the installation first; when there is no such file there, it is read
+from the imported site package, which is where `site-spec/example.json` is. An absolute path is read as it is. To
+build your own site, copy the example, change it (the format, every key and the field values per datatype are in
+`SITE_SPEC.md`; the JSON Schema is `extension/explayouts_core/share/spec/site-spec-1.schema.json`), check it with
+`./console exp:layouts:spec validate <file>` on an installation, and name your file instead.
 
 or in `kickstart.ini` for the kickstarter:
 
 ```ini
 [site_spec]
-# the spec file; a relative path is read from the root of the installation
-File=garden.json
+# the spec file; a relative path is read from the root of the installation, else from the site package
+File=site-spec/example.json
 # true (default): content and layouts are published and rules enabled; false: drafts only
 Publish=true
 # the user the site is built as (default: the administrator of the installation)

@@ -1,0 +1,85 @@
+{
+    "format": "exponential-site-spec",
+    "version": 1,
+    "site": { "identifier": "example", "name": "Example site" },
+    "content": {
+        "parent": { "remote_id": "media-o-1177" },
+        "items": [
+            {
+                "id": "home",
+                "class": "folder",
+                "fields": {
+                    "name": "Example site",
+                    "short_description": "<p>A small site built from a site spec during the installation.</p>",
+                    "show_children": true
+                },
+                "children": [
+                    {
+                        "id": "news",
+                        "class": "folder",
+                        "fields": { "name": "News", "short_description": "<p>What is new on the example site.</p>" },
+                        "children": [
+                            {
+                                "id": "welcome",
+                                "class": "article",
+                                "fields": {
+                                    "title": "Welcome to the example site",
+                                    "intro": "<p>This page, its folder and the home page layout come from one <strong>site spec</strong>.</p>",
+                                    "body": "<h2>What a site spec holds</h2><ul><li>a content tree of existing content classes</li><li>the layouts of the site</li><li>the rules that show them on pages</li><li>a few site settings</li></ul><p>The About page tells how to replace this example.</p>"
+                                }
+                            },
+                            {
+                                "id": "next-steps",
+                                "class": "article",
+                                "fields": {
+                                    "title": "Next steps",
+                                    "intro": "<p>Change the file, apply it again with <strong>exp:layouts:spec apply</strong>, and only what changed is written.</p>"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "id": "about",
+                        "class": "folder",
+                        "fields": {
+                            "name": "About",
+                            "description": "<p>Replace this example with a spec of your own, or edit the pages in the administration interface.</p>"
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "layouts": [
+        {
+            "layout": { "identifier": "example_home", "name": "Example site: home", "type": "layout_2" },
+            "zones": {
+                "header": { "link": { "layout": "fd0aa7af77a85a03bf1080018f5db1dc", "zone": "header" } },
+                "pre_footer": { "link": { "layout": "d14c82715a0c5f1da1e6df4d0b77e638", "zone": "main" } },
+                "footer": { "link": { "layout": "fd0aa7af77a85a03bf1080018f5db1dc", "zone": "footer" } },
+                "main": {
+                    "blocks": [
+                        { "type": "title", "name": "Heading", "parameters": { "title": "Welcome to the example site" } },
+                        { "type": "rich_text", "parameters": { "content": "<p>Built from a site spec right after the installation.</p>" } },
+                        {
+                            "type": "list",
+                            "name": "Latest news",
+                            "collection": {
+                                "type": "dynamic",
+                                "limit": 6,
+                                "query": { "type": "exponential_content_search", "parameters": { "parent_location_id": "@news" } }
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "rules": [
+        {
+            "layout": "example_home",
+            "targets": [ { "type": "node", "value": "@home" } ],
+            "priority": 10
+        }
+    ]
+}

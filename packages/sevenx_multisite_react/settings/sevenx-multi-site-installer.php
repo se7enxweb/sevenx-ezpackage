@@ -4209,7 +4209,8 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
      * The site spec file to build the site from after the installation, and how: null when none is given.
      *
      * The file comes from the environment variable EXP_SITE_SPEC, else from kickstart.ini
-     * [site_spec] File=. A relative path is read from the root of the installation. The other
+     * [site_spec] File=. A relative path is read from the root of the installation, and when
+     * there is no such file there, from the site package (which ships site-spec/example.json). The other
      * keys of [site_spec] (and their variables): Publish=true|false (EXP_SITE_SPEC_PUBLISH,
      * default true: the installed site is built and live), User=<login> (EXP_SITE_SPEC_USER,
      * default the administrator of the installation), Siteaccess=<name>
@@ -4258,7 +4259,13 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             return true;
         $file = $config['file'];
         if ( $file[0] !== '/' )
-            $file = eZSys::rootDir() . '/' . $file;
+        {
+            // from the root of the installation; else from the site package (site-spec/example.json is shipped)
+            $file = eZSys::rootDir() . '/' . $config['file'];
+            $package = $this->setting( 'package_object' );
+            if ( !is_file( $file ) && is_object( $package ) && is_file( $package->path() . '/' . $config['file'] ) )
+                $file = $package->path() . '/' . $config['file'];
+        }
         if ( !is_file( $file ) || !is_readable( $file ) )
         {
             eZDebug::writeError( 'The site spec file ' . $config['file'] . ' cannot be read; the site is installed without it', __METHOD__ );
