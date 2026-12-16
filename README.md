@@ -100,6 +100,33 @@ setup log and the site stays as installed. Every change is logged in `var/log/si
 applied (or applied again: a second run changes nothing) at any time with `./console exp:layouts:spec apply <file>
 --publish`.
 
+### Anonymous install report
+
+The installer of the multisite packages (`settings/install-scripts.php`) reports each install anonymously to
+`https://install.exponential.earth/api/v1/telemetry`, so the project can count installs per version and see how many
+fail. It prints one line when the install starts. Each install is reported twice under one random run id, so it is
+counted once: at its start and with its result (success, or failure when the post-install stops or the run ends
+before it). Each report is one request with a two-second timeout; an error is ignored, so the install never waits
+long and never fails because of it.
+
+What is sent, and nothing else (`kind` `run`, schema 2 of
+[telemetry.schema.json](https://install.exponential.earth/schema/telemetry.schema.json), `channel` `cjw`): the run
+id, the Exponential version, PHP major.minor, the database type, whether the install replaces an existing site,
+whether it is a test or automation run (`internal`), and the events (`start`, `result.success` or `result.failure`).
+No host name, address, path, site name, user name or e-mail is sent, and the receiver keeps no address.
+
+Turn it off with any of:
+
+- the environment variable `EXP_SETUP_TELEMETRY=0` (also `off`, `no`, `false`, `disabled`);
+- the environment variable `DO_NOT_TRACK=1`;
+- the command line flag `--no-telemetry`;
+- `site.ini` `[SetupSettings] Telemetry=disabled`, the setting of the setup wizard's own report.
+
+Automated installs (CI, demo rebuilds, test installs) set `EXP_TELEMETRY_CHANNEL_INTERNAL=1`; their runs are counted
+on their own line, never in the public figures. A caller that already reports the install (the Exponential
+Installer, the kickstarter) hands its run id over in `EXP_TELEMETRY_RUN`, and the installer reports under that id;
+it passes the id and the channel on in `EXP_TELEMETRY_RUN` and `EXP_TELEMETRY_CHANNEL`.
+
 ## Building
 
 ```bash
