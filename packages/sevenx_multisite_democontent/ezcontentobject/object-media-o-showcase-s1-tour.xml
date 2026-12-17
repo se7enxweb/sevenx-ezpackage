@@ -11,7 +11,7 @@
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5362" ezremote:identifier="teaser_intro" name="Teaser intro text" type="ezxmltext">
           <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/">
-            <paragraph>A guided tour of Exponential 6 on this server: twelve stops, ten to fifteen minutes, real features and real speed.</paragraph>
+            <paragraph>A guided tour of Exponential 6 on this server and in its documentation: twenty-four stops, from layouts and the admin to the headless contract, apps, encryption, serverless operation and Velocity, in twenty to thirty minutes.</paragraph>
           </section>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5363" ezremote:identifier="tags" name="Tags" type="eztags">

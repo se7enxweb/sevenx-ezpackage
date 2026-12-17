@@ -24,7 +24,7 @@
         </ezobject:attribute>
       </ezobject:object-translation>
       <ezobject:node-assignment-list>
-        <node-assignment is-main-node="1" parent-node-remote-id="853ae1d68933f53e66a056f150d8b322" name="Platform" node-id="26222" remote-id="01837930c840e251cbf99d79e1109611" sort-field="path" sort-order="1" priority="120"/>
+        <node-assignment is-main-node="1" parent-node-remote-id="853ae1d68933f53e66a056f150d8b322" name="Platform" node-id="26222" remote-id="01837930c840e251cbf99d79e1109611" sort-field="path" sort-order="1" priority="250"/>
       </ezobject:node-assignment-list>
     </ezobject:version>
   </ezobject:version-list>

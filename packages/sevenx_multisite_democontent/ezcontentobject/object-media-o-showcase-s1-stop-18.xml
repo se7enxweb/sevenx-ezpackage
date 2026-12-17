@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ezremote:object xmlns:ezremote="http://ez.no/ezobject" xmlns:ezobject="http://ez.no/object/" ezremote:id="62209" name="Serverless operation" ezremote:section_id="1" ezremote:owner_id="14" ezremote:class_id="72" ezremote:published="Thu, 17 Dec 2026 20:53:29 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:29 GMT" remote_id="showcase-s1-stop-18" class_remote_id="71f8cc283a01e33187637fc0740cbeaa" ezremote:class_identifier="ng_shortcut" ezremote:always_available="1" initial_language="eng-US">
+  <ezobject:version-list xmlns:ezobject="http://ez.no/object/" active_version="1">
+    <ezobject:version xmlns:ezremote="http://ez.no/ezobject" ezremote:version="1" ezremote:status="1" ezremote:created="Thu, 17 Dec 2026 20:53:29 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:29 GMT" initial_language="eng-US">
+      <ezobject:object-translation language="eng-US" object_name="Serverless operation">
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213622" ezremote:identifier="title" name="Title" type="ezstring">
+          <text>Serverless when you want it</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213623" ezremote:identifier="teaser_title" name="Teaser title" type="ezstring">
+          <text>Serverless operation</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213624" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="c2fa4edfac6cfe5c263daf2f52ca5fe0" alternative-text="Serverless when you want it"/>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213625" ezremote:identifier="teaser_intro" name="Teaser intro" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/">
+            <paragraph>Exponential 6.0.15 runs on AWS Lambda, Google Cloud Run, Azure Container Apps and other platforms that start and stop instances. Stored files go to S3, caches and their expiry to Valkey, the code runs read-only with one writable directory, logs go to standard error as JSON lines, and cronjobs run as single runs with a shared lock or through the expqueue runner. Every part is off by default, so a classic installation keeps working as before.</paragraph>
+            <paragraph><link href="https://doc.exponential.earth/exphelp/viewer/guides/serverless/README.md">Running serverless</link> <link href="https://doc.exponential.earth/exphelp/viewer/features/6.0/cronjob-single-run.md">Cronjobs as single runs</link></paragraph>
+          </section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213626" ezremote:identifier="use_shortcut_name" name="Use shortcut name" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213627" ezremote:identifier="link" name="Link" type="ngenhancedlink">
+          <text></text>
+        </ezobject:attribute>
+      </ezobject:object-translation>
+      <ezobject:node-assignment-list>
+        <node-assignment is-main-node="1" parent-node-remote-id="853ae1d68933f53e66a056f150d8b322" name="Serverless operation" node-id="60094" remote-id="e83c04ec0872d5bc51d1dd4a17caaf4b" sort-field="path" sort-order="1" priority="180"/>
+      </ezobject:node-assignment-list>
+    </ezobject:version>
+  </ezobject:version-list>
+</ezremote:object>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ezremote:object xmlns:ezremote="http://ez.no/ezobject" xmlns:ezobject="http://ez.no/object/" ezremote:id="62213" name="Exponential Edge" ezremote:section_id="1" ezremote:owner_id="14" ezremote:class_id="72" ezremote:published="Thu, 17 Dec 2026 20:53:36 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:36 GMT" remote_id="showcase-s1-stop-22" class_remote_id="71f8cc283a01e33187637fc0740cbeaa" ezremote:class_identifier="ng_shortcut" ezremote:always_available="1" initial_language="eng-US">
+  <ezobject:version-list xmlns:ezobject="http://ez.no/object/" active_version="1">
+    <ezobject:version xmlns:ezremote="http://ez.no/ezobject" ezremote:version="1" ezremote:status="1" ezremote:created="Thu, 17 Dec 2026 20:53:35 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:35 GMT" initial_language="eng-US">
+      <ezobject:object-translation language="eng-US" object_name="Exponential Edge">
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213654" ezremote:identifier="title" name="Title" type="ezstring">
+          <text>Exponential Edge: a Swift front end for many sites</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213655" ezremote:identifier="teaser_title" name="Teaser title" type="ezstring">
+          <text>Exponential Edge</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213656" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="f57292313dd05ffd8b8e6f7ad9a8527d" alternative-text="Exponential Edge: a Swift front end for many sites"/>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213657" ezremote:identifier="teaser_intro" name="Teaser intro" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/">
+            <paragraph>Exponential Edge, written in Swift 6 on Vapor 4, serves many sites from one instance, each reading from one Exponential installation or a cluster of backend nodes with health checks and failover. Pages are rendered on the server with Leaf, pre-rendered and renewed by the kernel's publish webhook, and cached in memory and in Valkey or Redis, with JSON and GraphQL routes for apps and draft preview for editors.</paragraph>
+            <paragraph><link href="https://github.com/se7enxweb/exponential-edge">Exponential Edge on GitHub</link> <link href="https://github.com/se7enxweb/exponential-edge/pkgs/container/exponential-edge">Container image</link></paragraph>
+          </section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213658" ezremote:identifier="use_shortcut_name" name="Use shortcut name" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213659" ezremote:identifier="link" name="Link" type="ngenhancedlink">
+          <text></text>
+        </ezobject:attribute>
+      </ezobject:object-translation>
+      <ezobject:node-assignment-list>
+        <node-assignment is-main-node="1" parent-node-remote-id="853ae1d68933f53e66a056f150d8b322" name="Exponential Edge" node-id="60098" remote-id="af663a6584f13462070be9bc143c02c0" sort-field="path" sort-order="1" priority="220"/>
+      </ezobject:node-assignment-list>
+    </ezobject:version>
+  </ezobject:version-list>
+</ezremote:object>

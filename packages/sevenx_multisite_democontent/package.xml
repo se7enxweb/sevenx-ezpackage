@@ -32,6 +32,9 @@
     <entry timestamp="1797422400" person="7x" email="info@se7enx.com" release="3">
       <change>A Feature tour: a tour page (/feature-tour) and one page per area (content and editing, headless and APIs, databases and clusters, performance, security and privacy, commerce, multilingual, operations, integrations, developer tools), each linking its documentation and eZpedia articles.</change>
     </entry>
+    <entry timestamp="1797508800" person="7x" email="info@se7enx.com" release="4">
+      <change>The tour page (/exponential-live) has twenty-four stops: new are the headless contract, its 88 clients, libraries and integrations, OAuth for apps, the Exponential app on eight platforms, encryption at rest, serverless operation, the Cloudflare guides, the request shield, caches in Valkey or Redis, Exponential Edge, fork-exponential and the protocols of Velocity, each with a screenshot and links to its documentation.</change>
+    </entry>
   </changelog>
   <simple-files>
     <simple-file key="a0d2425f8f7336a92389b0c26755a902" original-path="var/site/storage/images/bold-agency/careers/job-positions/brand-strategist/303-5-eng-US/brand-strategist.jpg" package-path="simplefiles/4d7492d6.jpg"/>
@@ -348,6 +351,18 @@
     <simple-file key="bf502cacab49255efb6ac32e3c095298" original-path="var/site/storage/images/fit-healthy/exponential-live/online-editor/5425-3-eng-US/online-editor.png" package-path="simplefiles/7bf87e11.png"/>
     <simple-file key="ea17ec41af7e43c2b3a41332a301cfbe" original-path="var/site/storage/images/fit-healthy/exponential-live/audit-trail/5431-3-eng-US/audit-trail.png" package-path="simplefiles/43fc47ff.png"/>
     <simple-file key="b8b54295d75bb5668a603c1e810cbefd" original-path="var/site/storage/images/fit-healthy/exponential-live/platform/5437-3-eng-US/platform.png" package-path="simplefiles/35fa270f.png"/>
+    <simple-file key="b9c5ac8ac45dee9eea3bed8f947c5c8f" original-path="var/site/storage/images/fit-healthy/exponential-live/headless-contract/213584-1-eng-US/headless-contract.png" package-path="simplefiles/b884eec5.png"/>
+    <simple-file key="dccc7a070cd8bc2b900ba11b05f65393" original-path="var/site/storage/images/fit-healthy/exponential-live/connectors/213592-1-eng-US/connectors.png" package-path="simplefiles/76a27308.png"/>
+    <simple-file key="55639d941e4fdd2b6886a0a8253bcf3c" original-path="var/site/storage/images/fit-healthy/exponential-live/oauth-for-apps/213600-1-eng-US/oauth-for-apps.png" package-path="simplefiles/7a954027.png"/>
+    <simple-file key="05473ddbaf4602e7819ccc09c7bd21ed" original-path="var/site/storage/images/fit-healthy/exponential-live/exponential-app/213608-1-eng-US/exponential-app.png" package-path="simplefiles/a199a287.png"/>
+    <simple-file key="a42e690076d49e613385d7550fb2608e" original-path="var/site/storage/images/fit-healthy/exponential-live/expencryption/213616-1-eng-US/expencryption.png" package-path="simplefiles/0127df6d.png"/>
+    <simple-file key="c2fa4edfac6cfe5c263daf2f52ca5fe0" original-path="var/site/storage/images/fit-healthy/exponential-live/serverless-operation/213624-1-eng-US/serverless-operation.png" package-path="simplefiles/48c6596a.png"/>
+    <simple-file key="b8ee8ef0c9ee840be61c5e36e01c6fb6" original-path="var/site/storage/images/fit-healthy/exponential-live/cloudflare-guides/213632-1-eng-US/cloudflare-guides.png" package-path="simplefiles/716e4a24.png"/>
+    <simple-file key="f8ff5c3768de7e0c2700219fc041dda7" original-path="var/site/storage/images/fit-healthy/exponential-live/exp_request_shield/213640-1-eng-US/exp_request_shield.png" package-path="simplefiles/9a2008a9.png"/>
+    <simple-file key="d790cb4977641bde5b7c043a2a342f29" original-path="var/site/storage/images/fit-healthy/exponential-live/sevenx_valkey_cache/213648-1-eng-US/sevenx_valkey_cache.png" package-path="simplefiles/2bcbabc2.png"/>
+    <simple-file key="f57292313dd05ffd8b8e6f7ad9a8527d" original-path="var/site/storage/images/fit-healthy/exponential-live/exponential-edge/213656-1-eng-US/exponential-edge.png" package-path="simplefiles/fa5bc5ba.png"/>
+    <simple-file key="6164979d1cf38c46e0abb8908ecfc62e" original-path="var/site/storage/images/fit-healthy/exponential-live/fork-exponential/213664-1-eng-US/fork-exponential.png" package-path="simplefiles/2e53db16.png"/>
+    <simple-file key="6d8459b68b871357b8e21f043466a78e" original-path="var/site/storage/images/fit-healthy/exponential-live/exponential-velocity-protocols/213672-1-eng-US/exponential-velocity-protocols.png" package-path="simplefiles/c4c9e4c9.png"/>
 </simple-files>
   <version>
     <number>6.0</number>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ezremote:object xmlns:ezremote="http://ez.no/ezobject" xmlns:ezobject="http://ez.no/object/" ezremote:id="62205" name="Connectors" ezremote:section_id="1" ezremote:owner_id="14" ezremote:class_id="72" ezremote:published="Thu, 17 Dec 2026 20:53:24 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:24 GMT" remote_id="showcase-s1-stop-14" class_remote_id="71f8cc283a01e33187637fc0740cbeaa" ezremote:class_identifier="ng_shortcut" ezremote:always_available="1" initial_language="eng-US">
+  <ezobject:version-list xmlns:ezobject="http://ez.no/object/" active_version="1">
+    <ezobject:version xmlns:ezremote="http://ez.no/ezobject" ezremote:version="1" ezremote:status="1" ezremote:created="Thu, 17 Dec 2026 20:53:24 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:24 GMT" initial_language="eng-US">
+      <ezobject:object-translation language="eng-US" object_name="Connectors">
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213590" ezremote:identifier="title" name="Title" type="ezstring">
+          <text>88 clients, libraries and integrations</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213591" ezremote:identifier="teaser_title" name="Teaser title" type="ezstring">
+          <text>Connectors</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213592" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="dccc7a070cd8bc2b900ba11b05f65393" alternative-text="88 clients, libraries and integrations"/>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213593" ezremote:identifier="teaser_intro" name="Teaser intro" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/">
+            <paragraph>The contract is generated into 41 clients, from TypeScript, Dart, PHP, Python, Swift, Kotlin, .NET, Ruby, Rust and Go to Qt for KDE, Vala for GNOME, Windows, DOS, Haiku and Amiga, each released by its own CI. With 23 integrations, 16 libraries, 6 tools and 2 examples, that makes 88 ways to connect a program to Exponential.</paragraph>
+            <paragraph><link href="https://ezpedia.exponential.earth/en/exp/headless">Headless on eZpedia</link> <link href="https://doc.exponential.earth/exphelp/viewer/headless/headless-contract.md">The generated clients</link></paragraph>
+          </section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213594" ezremote:identifier="use_shortcut_name" name="Use shortcut name" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213595" ezremote:identifier="link" name="Link" type="ngenhancedlink">
+          <text></text>
+        </ezobject:attribute>
+      </ezobject:object-translation>
+      <ezobject:node-assignment-list>
+        <node-assignment is-main-node="1" parent-node-remote-id="853ae1d68933f53e66a056f150d8b322" name="Connectors" node-id="60090" remote-id="dd2fc1ddca0e96bbff1841b1c6aa9f11" sort-field="path" sort-order="1" priority="140"/>
+      </ezobject:node-assignment-list>
+    </ezobject:version>
+  </ezobject:version-list>
+</ezremote:object>

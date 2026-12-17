@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ezremote:object xmlns:ezremote="http://ez.no/ezobject" xmlns:ezobject="http://ez.no/object/" ezremote:id="62211" name="exp_request_shield" ezremote:section_id="1" ezremote:owner_id="14" ezremote:class_id="72" ezremote:published="Thu, 17 Dec 2026 20:53:33 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:33 GMT" remote_id="showcase-s1-stop-20" class_remote_id="71f8cc283a01e33187637fc0740cbeaa" ezremote:class_identifier="ng_shortcut" ezremote:always_available="1" initial_language="eng-US">
+  <ezobject:version-list xmlns:ezobject="http://ez.no/object/" active_version="1">
+    <ezobject:version xmlns:ezremote="http://ez.no/ezobject" ezremote:version="1" ezremote:status="1" ezremote:created="Thu, 17 Dec 2026 20:53:32 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:32 GMT" initial_language="eng-US">
+      <ezobject:object-translation language="eng-US" object_name="exp_request_shield">
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213638" ezremote:identifier="title" name="Title" type="ezstring">
+          <text>A request shield before the kernel starts</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213639" ezremote:identifier="teaser_title" name="Teaser title" type="ezstring">
+          <text>exp_request_shield</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213640" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="f8ff5c3768de7e0c2700219fc041dda7" alternative-text="A request shield before the kernel starts"/>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213641" ezremote:identifier="teaser_intro" name="Teaser intro" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/">
+            <paragraph>exp_request_shield decides every request before the kernel starts: it turns away scanners, floods and stray form posts, refuses system URLs and internal files, keeps page caches clean and asks suspicious clients for a browser check. A request costs a few microseconds, under PHP-FPM and under Velocity, on any hosting. Administrators watch its log in Setup and can pause it at once.</paragraph>
+            <paragraph>
+              <link href="https://doc.exponential.earth/exphelp/viewer/guides/request-shield.md">Setting up the request shield</link>
+            </paragraph>
+          </section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213642" ezremote:identifier="use_shortcut_name" name="Use shortcut name" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213643" ezremote:identifier="link" name="Link" type="ngenhancedlink">
+          <text></text>
+        </ezobject:attribute>
+      </ezobject:object-translation>
+      <ezobject:node-assignment-list>
+        <node-assignment is-main-node="1" parent-node-remote-id="853ae1d68933f53e66a056f150d8b322" name="exp_request_shield" node-id="60096" remote-id="4fcf7cf27fae2171632beca06d6c6332" sort-field="path" sort-order="1" priority="200"/>
+      </ezobject:node-assignment-list>
+    </ezobject:version>
+  </ezobject:version-list>
+</ezremote:object>

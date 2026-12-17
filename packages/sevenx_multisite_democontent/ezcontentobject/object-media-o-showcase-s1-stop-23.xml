@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ezremote:object xmlns:ezremote="http://ez.no/ezobject" xmlns:ezobject="http://ez.no/object/" ezremote:id="62214" name="fork-exponential" ezremote:section_id="1" ezremote:owner_id="14" ezremote:class_id="72" ezremote:published="Thu, 17 Dec 2026 20:53:37 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:37 GMT" remote_id="showcase-s1-stop-23" class_remote_id="71f8cc283a01e33187637fc0740cbeaa" ezremote:class_identifier="ng_shortcut" ezremote:always_available="1" initial_language="eng-US">
+  <ezobject:version-list xmlns:ezobject="http://ez.no/object/" active_version="1">
+    <ezobject:version xmlns:ezremote="http://ez.no/ezobject" ezremote:version="1" ezremote:status="1" ezremote:created="Thu, 17 Dec 2026 20:53:36 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:36 GMT" initial_language="eng-US">
+      <ezobject:object-translation language="eng-US" object_name="fork-exponential">
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213662" ezremote:identifier="title" name="Title" type="ezstring">
+          <text>Your own synced copy with fork-exponential</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213663" ezremote:identifier="teaser_title" name="Teaser title" type="ezstring">
+          <text>fork-exponential</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213664" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="6164979d1cf38c46e0abb8908ecfc62e" alternative-text="Your own synced copy with fork-exponential"/>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213665" ezremote:identifier="teaser_intro" name="Teaser intro" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/">
+            <paragraph>fork-exponential forks the official Exponential repositories into an account or organization of your own on GitHub, GitLab, Gitea or Forgejo, keeps the copies in sync with upstream and shows how far each one has moved. Its list holds 208 public repositories in 9 groups, 61 of them needed by a working installation, and every command offers --dry-run and --json.</paragraph>
+            <paragraph><link href="https://doc.exponential.earth/exponential/6/technical-manual/installation/forking-the-official-repositories">Forking the official repositories</link> <link href="https://github.com/se7enxweb/fork-exponential">fork-exponential on GitHub</link></paragraph>
+          </section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213666" ezremote:identifier="use_shortcut_name" name="Use shortcut name" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213667" ezremote:identifier="link" name="Link" type="ngenhancedlink">
+          <text></text>
+        </ezobject:attribute>
+      </ezobject:object-translation>
+      <ezobject:node-assignment-list>
+        <node-assignment is-main-node="1" parent-node-remote-id="853ae1d68933f53e66a056f150d8b322" name="fork-exponential" node-id="60099" remote-id="a9fddeec07e009a2e7d46737dc2f86c8" sort-field="path" sort-order="1" priority="230"/>
+      </ezobject:node-assignment-list>
+    </ezobject:version>
+  </ezobject:version-list>
+</ezremote:object>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ezremote:object xmlns:ezremote="http://ez.no/ezobject" xmlns:ezobject="http://ez.no/object/" ezremote:id="62204" name="Headless contract" ezremote:section_id="1" ezremote:owner_id="14" ezremote:class_id="72" ezremote:published="Thu, 17 Dec 2026 20:53:23 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:23 GMT" remote_id="showcase-s1-stop-13" class_remote_id="71f8cc283a01e33187637fc0740cbeaa" ezremote:class_identifier="ng_shortcut" ezremote:always_available="1" initial_language="eng-US">
+  <ezobject:version-list xmlns:ezobject="http://ez.no/object/" active_version="1">
+    <ezobject:version xmlns:ezremote="http://ez.no/ezobject" ezremote:version="1" ezremote:status="1" ezremote:created="Thu, 17 Dec 2026 20:53:21 GMT" ezremote:modified="Thu, 17 Dec 2026 20:53:21 GMT" initial_language="eng-US">
+      <ezobject:object-translation language="eng-US" object_name="Headless contract">
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213582" ezremote:identifier="title" name="Title" type="ezstring">
+          <text>One headless contract, REST and GraphQL</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213583" ezremote:identifier="teaser_title" name="Teaser title" type="ezstring">
+          <text>Headless contract</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213584" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="b9c5ac8ac45dee9eea3bed8f947c5c8f" alternative-text="One headless contract, REST and GraphQL"/>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213585" ezremote:identifier="teaser_intro" name="Teaser intro" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/">
+            <paragraph>Every site publishes its content classes as one contract in two formats, an OpenAPI 3.1 document and a GraphQL schema, filtered by what the requester may read and hashed so a client knows when to regenerate. The core contract carries the content API and the editorial operations an app edits with: drafts, versions, publishing, approvals and uploads; the extended contract adds every other feature set. Answers carry an ETag and come back as 304 Not Modified when nothing changed, and /api/content/v1/resolve?urlAlias= returns the content at any address.</paragraph>
+            <paragraph><link href="https://doc.exponential.earth/exphelp/viewer/headless/rest-and-openapi.md">The content REST API</link> <link href="https://doc.exponential.earth/exphelp/viewer/headless/headless-contract.md">The headless contract</link> <link href="https://doc.exponential.earth/exphelp/viewer/headless/caching.md">Caching, ETags and 304</link></paragraph>
+          </section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213586" ezremote:identifier="use_shortcut_name" name="Use shortcut name" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="213587" ezremote:identifier="link" name="Link" type="ngenhancedlink">
+          <text></text>
+        </ezobject:attribute>
+      </ezobject:object-translation>
+      <ezobject:node-assignment-list>
+        <node-assignment is-main-node="1" parent-node-remote-id="853ae1d68933f53e66a056f150d8b322" name="Headless contract" node-id="60089" remote-id="9c9c1ce9787c1cca04fb288e266220e1" sort-field="path" sort-order="1" priority="130"/>
+      </ezobject:node-assignment-list>
+    </ezobject:version>
+  </ezobject:version-list>
+</ezremote:object>
