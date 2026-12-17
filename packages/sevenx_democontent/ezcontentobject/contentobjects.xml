@@ -192,7 +192,7 @@
     <object-file filename="object-900f903db3d475be75848c4f0b111daa.xml"/>
     <object-file filename="object-e57692585094804bc95c66e07afd3ccc.xml"/>
     <object-file filename="object-3943fea47ad7fa8b89fcd5fd495e2ca7.xml"/>
-  </object-files-list>
+  <object-file filename="object-feature-tour.xml" /><object-file filename="object-feature-tour-content-and-editing.xml" /><object-file filename="object-feature-tour-headless-and-apis.xml" /><object-file filename="object-feature-tour-databases-and-clusters.xml" /><object-file filename="object-feature-tour-performance.xml" /><object-file filename="object-feature-tour-security-and-privacy.xml" /><object-file filename="object-feature-tour-commerce.xml" /><object-file filename="object-feature-tour-multilingual.xml" /><object-file filename="object-feature-tour-operations.xml" /><object-file filename="object-feature-tour-integrations.xml" /><object-file filename="object-feature-tour-developer-tools.xml" /></object-files-list>
   <site-access-list>
     <site-access>sevenx_site_user</site-access>
   </site-access-list>
@@ -211,5 +211,5 @@
     <top-node node-id="229" remote-id="7c236389e94f769021b8b9a283cc00bc">Brand</top-node>
     <top-node node-id="231" remote-id="f33686096b7e551a24e9c19cb04128c2">Galleries</top-node>
     <top-node node-id="232" remote-id="bf80970e31b3365dae3f5169a1ae079b">Products</top-node>
-  </top-node-list>
+  <top-node node-id="27001" remote-id="feature-tour-node">Feature tour</top-node></top-node-list>
 </content-object>

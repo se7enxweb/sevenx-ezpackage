@@ -36,6 +36,9 @@
     <entry timestamp="1705211779" person="Administrator User" email="nospam@se7enx.com" release="1">
       <change>Creation of package.</change>
     </entry>
+    <entry timestamp="1797422400" person="7x" email="info@se7enx.com" release="2">
+      <change>A Feature tour: a tour folder (/feature-tour) at the top of the site and one article per area (content and editing, headless and APIs, databases and clusters, performance, security and privacy, commerce, multilingual, operations, integrations, developer tools), each linking its documentation and eZpedia articles.</change>
+    </entry>
   </changelog>
 
   <simple-files>
