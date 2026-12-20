@@ -1452,6 +1452,11 @@ class SevenxeZWebinInstaller extends eZSiteInstaller
                 '_function' => 'postInstallEnableSearchStatsOnEverySiteaccess',
                 '_params' => array()
             ),
+            // After the roles: whoever reads collected information also opens the files uploaded with it.
+            array(
+                '_function' => 'postInstallGrantEnhancedFileDownload',
+                '_params' => array()
+            ),
 
             // Cosmetic, and deliberately last. executeSteps aborts the whole
             // chain on the first step that reports an error, and the template
@@ -2904,6 +2909,39 @@ class SevenxeZWebinInstaller extends eZSiteInstaller
     function solutionExtensionName()
     {
         return 'sevenx_themes_simple';
+    }
+
+    /**
+     * The policy enhancedezbinaryfile/download for every role that may read collected information (infocollector/read
+     * or infocollector/*): the files visitors upload with a form open through enhancedezbinaryfile/download/<id>. The
+     * extension's own enhancedezbinaryfileDownloadPolicy decides and writes; without the extension (or before its
+     * 4.4.18) nothing happens. A role with every module already has it. Never stops the install.
+     */
+    function postInstallGrantEnhancedFileDownload( $params = false )
+    {
+        if ( !class_exists( 'enhancedezbinaryfileDownloadPolicy' ) )
+        {
+            $file = eZExtension::baseDirectory() . '/enhancedezbinaryfile/classes/enhancedezbinaryfiledownloadpolicy.php';
+            if ( !is_file( $file ) )
+            {
+                eZDebug::writeNotice( 'enhancedezbinaryfile with its download policy is not installed: nothing to grant', __METHOD__ );
+                return true;
+            }
+            require_once $file;
+        }
+        try
+        {
+            $roles = enhancedezbinaryfileDownloadPolicy::grant();
+            $names = array();
+            foreach ( $roles as $role )
+                $names[] = $role['name'];
+            eZDebug::writeNotice( 'enhancedezbinaryfile/download granted to: ' . ( $names ? implode( ', ', $names ) : 'no role (none reads collected information without every module)' ), __METHOD__ );
+        }
+        catch ( Exception $e )
+        {
+            eZDebug::writeError( 'enhancedezbinaryfile/download could not be granted: ' . $e->getMessage(), __METHOD__ );
+        }
+        return true;
     }
 
     /**
