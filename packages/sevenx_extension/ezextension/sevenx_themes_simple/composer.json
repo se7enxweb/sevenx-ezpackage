@@ -18,7 +18,11 @@
         "php": ">=5.0.0",
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
+    "conflict": {
+        "se7enxweb/ezstarrating": "<6.0.24"
+    },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "sevenx_themes_simple",
         "ezpublish-legacy-extension-name": "sevenx_themes_simple"
     }

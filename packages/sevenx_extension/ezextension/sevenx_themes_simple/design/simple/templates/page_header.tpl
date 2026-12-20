@@ -29,9 +29,12 @@
                 <label for="simple-search-field" class="exps-sr-only">{'Search for'|i18n( 'design/admin/content/search' )}</label>
                 <input id="simple-search-field" class="simple-search-field" type="search" name="SearchText" placeholder="{'Search'|i18n( 'design/admin/content/search' )}" />
                 <button type="submit" class="simple-search-button">{'Search'|i18n( 'design/admin/content/search' )}</button>
+                {* the suggestions exist from Exponential 6.0.15 on, with site.ini [SiteSearchSuggestSettings] *}
+                {if ezini_hasvariable( 'SiteSearchSuggestSettings', 'Enabled', 'site.ini' )}
                 {include uri='design:parts/front_search_suggest.tpl'}
+                {/if}
             </form>
-            <a href="/shop/cart"><i class="fa-solid fa-cart-shopping fa-2xl"></i></a>
+            <a href={concat( '/shop/', cond( ezini_hasvariable( 'BasketSettings', 'BasketViewName', 'shop.ini' ), ezini( 'BasketSettings', 'BasketViewName', 'shop.ini' ), 'basket' ) )|ezurl}><i class="fa-solid fa-cart-shopping fa-2xl"></i></a>
     </nav>
   </header>
   <!-- Header area: END -->

@@ -2,7 +2,8 @@
 <extension name="sevenx_themes_simple">
   <file name="LICENSE" md5sum="eb723b61539feef013de476e68b5c50a"/>
   <file name="LICENSE.md" md5sum="997952899e23a7b668a65e47efa9763e"/>
-  <file name="composer.json" md5sum="29be1ce8aee40f5ec8c2d694948c7dd6"/>
+  <file name="README.md" md5sum="54adaf0b7cf924de46ba3798bbe5f36f"/>
+  <file name="composer.json" md5sum="2b992c69a49d8b7d23c9cd4a7b0fcfe7"/>
   <file name="design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="simple" path="/design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="images" path="/design/simple" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
@@ -152,7 +153,7 @@
   <file name="types" path="/design/simple/stylesheets/libs/splide" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="index.d.ts" path="/design/simple/stylesheets/libs/splide/types" md5sum="2861aecaa7fe69f8fca2acdf3f246f44"/>
   <file name="magnific-popup.css" path="/design/simple/stylesheets" md5sum="30b593b71d7672658f89bfea0ab360c9"/>
-  <file name="main.css" path="/design/simple/stylesheets" md5sum="0dda11520d7a2a65163745b832d2650e"/>
+  <file name="main.css" path="/design/simple/stylesheets" md5sum="b422e499745f8c3799508cdba608a6dd"/>
   <file name="main.min.css" path="/design/simple/stylesheets" md5sum="73eff6264c6c359ecf679cba1433b8ad"/>
   <file name="main.res.css" path="/design/simple/stylesheets" md5sum="8b86271270f4292a128c8c85251bdb20"/>
   <file name="main.res.min.css" path="/design/simple/stylesheets" md5sum="9b80365dba5aaff7428d9d39db06273b"/>
@@ -164,8 +165,9 @@
   <file name="view" path="/design/simple/templates/content/datatype" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="ezimage.tpl" path="/design/simple/templates/content/datatype/view" md5sum="d2f06b8d1b4277a371c275a683be53ef"/>
   <file name="ezmedia.tpl" path="/design/simple/templates/content/datatype/view" md5sum="1a6d6a27f0e8961a41f63c1858ec2745"/>
-  <file name="ezsrrating.tpl" path="/design/simple/templates/content/datatype/view" md5sum="9998e3889c3b0a350a0ccfd2cf8f0718"/>
-  <file name="search.tpl" path="/design/simple/templates/content" md5sum="1971bc3dcab6cd5d6474fa3697d93c52"/>
+  <file name="ezsrrating.tpl" path="/design/simple/templates/content/datatype/view" md5sum="864c0340a4af14b9ad8b4e76b74dc6c8"/>
+  <file name="search.tpl" path="/design/simple/templates/content" md5sum="e4391f721ad378b1968345d5b4703be1"/>
+  <file name="search_results.tpl" path="/design/simple/templates/content" md5sum="b408dedd76df557496cdbf41f44f16a3"/>
   <file name="view" path="/design/simple/templates/content" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="billboard.tpl" path="/design/simple/templates/content/view" md5sum="b1dcf8a4f02f55c0749a2382be80a3c8"/>
   <file name="lightbox-thumb.tpl" path="/design/simple/templates/content/view" md5sum="e5a248a5294b6c577fa331e3755ad28b"/>
@@ -195,7 +197,7 @@
   <file name="page_head.tpl" path="/design/simple/templates" md5sum="326fe7d618a5a678f9024e377f1d076c"/>
   <file name="page_head_script.tpl" path="/design/simple/templates" md5sum="1171b8db32db4757796fc72ac91d4fbd"/>
   <file name="page_head_style.tpl" path="/design/simple/templates" md5sum="800e272993ef5d92596e979977168d36"/>
-  <file name="page_header.tpl" path="/design/simple/templates" md5sum="871323f4ec804ee884244e0c1caefc99"/>
+  <file name="page_header.tpl" path="/design/simple/templates" md5sum="a637ead4e65dec6dd141106648c5c172"/>
   <file name="pagelayout.tpl" path="/design/simple/templates" md5sum="a54df79a39379df8252854f5a24fbd07"/>
   <file name="parts" path="/design/simple/templates" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="blog" path="/design/simple/templates/parts" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
@@ -205,16 +207,16 @@
   <file name="accounthandlers" path="/design/simple/templates/shop" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="html" path="/design/simple/templates/shop/accounthandlers" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="ez.tpl" path="/design/simple/templates/shop/accounthandlers/html" md5sum="70255d4083323d8f47b71c0f5a61448b"/>
-  <file name="basket.tpl" path="/design/simple/templates/shop" md5sum="e1eed039e87550310970a8b7076c0809"/>
-  <file name="confirmorder.tpl" path="/design/simple/templates/shop" md5sum="b11b1c77f0d19ba901dfea845ca3e449"/>
+  <file name="basket.tpl" path="/design/simple/templates/shop" md5sum="107720119f27b080a083b2a35a830eef"/>
+  <file name="confirmorder.tpl" path="/design/simple/templates/shop" md5sum="253f078b9c8cc27331aa7478bb1f2d20"/>
   <file name="country" path="/design/simple/templates/shop" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="edit.tpl" path="/design/simple/templates/shop/country" md5sum="7ec3a0fb0dedca74e8ed9c19bde9bcb8"/>
-  <file name="orderview.tpl" path="/design/simple/templates/shop" md5sum="307629271cf0c8baa4661b6e8e41b7f8"/>
+  <file name="orderview.tpl" path="/design/simple/templates/shop" md5sum="3f148febd1786be76f1a829b2342cc99"/>
   <file name="userregister.tpl" path="/design/simple/templates/shop" md5sum="c2f2ed109a7d9743c99827a6a162b5a7"/>
   <file name="user" path="/design/simple/templates" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="login.tpl" path="/design/simple/templates/user" md5sum="83bacd09676e171000093e761a056fd1"/>
-  <file name="extension.xml" md5sum="ffea9b138ebd0aa9f8af6906163bf16c"/>
-  <file name="ezinfo.php" md5sum="6c3dbda89e2033e07c52feae73e0a6db"/>
+  <file name="extension.xml" md5sum="4330d87b844761fa5c3c2c75fd26ea36"/>
+  <file name="ezinfo.php" md5sum="cb829f4e69b4bbbe2df3d7cd0ac04c7f"/>
   <file name="packages" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="article-1.0-1.ezpkg" path="/packages" md5sum="f97ea3180f7a432577609869f80cd1d2"/>
   <file name="article_main_page-1.0-1.ezpkg" path="/packages" md5sum="5f3c9ea5857d7772bc1c8adeb08f78fd"/>
