@@ -90,7 +90,7 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         // the two themes stay at the end. Within the explayouts family the
         // providers (core, api, standard, the query types) are listed before
         // the UI that consumes them.
-        $this->addSetting( 'extension_list', array( 
+        $this->addSetting( 'extension_list', $this->installedExtensions( array( 
             'xrowmetadata',
             // Exponential UI before ezjscore: its settings (ezjsc::jquery as jQuery 4,
             // the admin's BackendJavaScriptList and BackendCSSFileList) win over
@@ -201,7 +201,7 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             // exp_adminui is deliberately not here: it is an access extension of the administration siteaccesses
             // alone (admin, editor and adminui: ActiveAccessExtensions[], see adminAccessExtensionList() and
             // adminUISiteaccessName()), so every other siteaccess keeps its own design.
-        ) );
+        ) ) );
         $this->addSetting( 'version', $this->solutionVersion() );
         $this->addSetting( 'locales', eZSiteInstaller::getParam( $parameters, 'all_language_codes', array() ) );
         $this->addSetting( 'primary_language', eZSiteInstaller::getParam( $parameters, 'all_language_codes/0', '' ) );
@@ -2100,6 +2100,27 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
       pre-install stuff.
     */
     /**
+     * The extensions of $list that the installation has (a directory under extension/), in their order.
+     *
+     * Composer installs only the extensions the running PHP version supports: on PHP 7.4 the layouts
+     * (explayouts*), sevenx_themes_media, exp_enhanced_link and others are not installed. An extension
+     * named in ActiveExtensions[] without its directory is reported on every request and its schema,
+     * datatypes and settings are missing, so it is not written at all.
+     */
+    function installedExtensions( array $list )
+    {
+        $installed = array();
+        foreach ( $list as $extension )
+        {
+            if ( is_dir( eZExtension::baseDirectory() . '/' . $extension ) )
+                $installed[] = $extension;
+            else
+                eZDebug::writeNotice( "Extension '$extension' is not installed; it is not activated", __METHOD__ );
+        }
+        return $installed;
+    }
+
+    /**
      * Make the settings of every extension the site will run with part of
      * this run, before the packages are installed.
      *
@@ -2185,23 +2206,27 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $ini->setVariable( 'FileSettings', 'VarDir', 'var/site' );
         $this->activateSiteExtensionSettings( $ini );
         $contentINI = eZINI::instance( 'content.ini' );
+        // The datatype of each of these extensions, only when the installation has the extension: where
+        // Composer did not install exp_enhanced_link (it needs a newer PHP), ngenhancedlink is not offered,
+        // and the class import leaves out the attributes that need it instead of storing them unreadable.
         $datatypeRepositories = $contentINI->variable( 'DataTypeSettings', 'ExtensionDirectories' );
-        $datatypeRepositories[] = 'ezstarrating';
-        $datatypeRepositories[] = 'ezgmaplocation';
-        $datatypeRepositories[] = 'exp_enhanced_link';
-        $datatypeRepositories[] = 'eztags';
-        $contentINI->setVariables( array( 
-            'DataTypeSettings' => array( 
-                'ExtensionDirectories' => $datatypeRepositories 
-            ) 
-        ) );
         $availableDatatype = $contentINI->variable( 'DataTypeSettings', 'AvailableDataTypes' );
-        $availableDatatype[] = 'ezsrrating';
-        $availableDatatype[] = 'ezgmaplocation';
-        $availableDatatype[] = 'ngenhancedlink';
-        $availableDatatype[] = 'eztags';
+        $extensionDatatypes = array(
+            'ezstarrating' => 'ezsrrating',
+            'ezgmaplocation' => 'ezgmaplocation',
+            'exp_enhanced_link' => 'ngenhancedlink',
+            'eztags' => 'eztags'
+        );
+        foreach ( $extensionDatatypes as $extension => $datatype )
+        {
+            if ( !is_dir( eZExtension::baseDirectory() . '/' . $extension ) )
+                continue;
+            $datatypeRepositories[] = $extension;
+            $availableDatatype[] = $datatype;
+        }
         $contentINI->setVariables( array( 
             'DataTypeSettings' => array( 
+                'ExtensionDirectories' => $datatypeRepositories,
                 'AvailableDataTypes' => $availableDatatype 
             ) 
         ) );
