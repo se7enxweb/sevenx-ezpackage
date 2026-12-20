@@ -71,7 +71,7 @@
 {section name=ProductItem loop=$order.product_items show=$order.product_items sequence=array(bglight,bgdark)}
 <tr class="bglight">
     <td colspan="2">    <input type="hidden" name="ProductItemIDList[]" value="{$ProductItem:item.id}" />
-    <a href={concat("/content/view/full/",$ProductItem:item.node_id,"/")|ezurl}>{$ProductItem:item.object_name}</a></td>
+    {if $ProductItem:item.item_object.contentobject.main_node}<a href={$ProductItem:item.item_object.contentobject.main_node.url_alias|ezurl}>{$ProductItem:item.object_name}</a>{else}{$ProductItem:item.object_name}{/if}</td>
 </tr>
 <tr class="bgdark">
     <td>

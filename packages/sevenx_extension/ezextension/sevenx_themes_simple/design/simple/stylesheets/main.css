@@ -1401,6 +1401,28 @@ body.floating-wt div#ezwt {
 .simple-search-page {
     padding-block: 2rem;
 }
+/* The label of the search fields is for screen readers only. The kernel's front_search.css hides .exps-sr-only from
+   6.0.15 on; this rule does the same where that stylesheet does not exist (6.0.14 and earlier). */
+.simple-search .exps-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+.simple-search-form {
+    margin: 1rem 0 1.5rem;
+}
+.simple-search-form .simple-search-field {
+    width: 20rem;
+}
+.simple-search-summary {
+    margin-block: 1rem;
+}
 @media (max-width: 767px) {
     .simple-search {
         flex: 1 1 100%;
