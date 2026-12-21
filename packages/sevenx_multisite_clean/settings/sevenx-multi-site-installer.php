@@ -174,9 +174,6 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             'tron',
             'exponential_editor_assets',
             'exp_code',
-            // sevenx_smarty, the Smarty extension (the kernel's composer.json requires it). On Exponential 6.0.15 the
-            // engine is the kernel's (lib/smarty) and the extension adds no classes; .stpl templates work either way.
-            'sevenx_smarty',
             // exp_proxy_purge (the kernel's composer.json requires it) purges Varnish, nginx and CDNs when content
             // changes. Its own default is Enabled=disabled with no driver: nothing is sent until it is configured.
             'exp_proxy_purge',
