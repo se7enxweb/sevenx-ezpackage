@@ -2641,17 +2641,6 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             eZDebug::writeNotice( "$siteaccess PathPrefix set to $alias", __METHOD__ );
         }
 
-        // The empty-path alias has to point at the user siteaccess home node;
-        // updateSubTreePath does not maintain it.
-        $userHome = eZContentObjectTreeNode::fetchByRemoteID( 'media-n-939' );
-        if ( $userHome )
-        {
-            $db = eZDB::instance();
-            $id = (int) $userHome->attribute( 'node_id' );
-            // ( text = '' OR text IS NULL ): the empty path is NULL where '' is NULL (Oracle)
-            $db->query( "UPDATE ezurlalias_ml SET action = 'eznode:$id' WHERE ( text = '' OR text IS NULL ) AND parent = 0" );
-        }
-
         return true;
     }
 
@@ -3679,10 +3668,6 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             $runtimeINI->setVariable( 'SiteSettings', 'IndexPage', $homeURL );
             $runtimeINI->setVariable( 'SiteSettings', 'DefaultPage', $homeURL );
             $runtimeINI->setVariable( 'SiteAccessSettings', 'PathPrefix', $homeAlias );
-
-            // Make sure the empty-root alias points to the home node so eZURLAliasML
-            // resolves it for the empty path (it is not updated by updateSubTreePath).
-            $db->query( "UPDATE ezurlalias_ml SET action='eznode:" . $homeNodeId . "' WHERE ( text = '' OR text IS NULL ) AND parent = 0" );
 
             eZDebug::writeNotice( "Set home page to $homeURL and prefix to $homeAlias", __FUNCTION__ );
         }
