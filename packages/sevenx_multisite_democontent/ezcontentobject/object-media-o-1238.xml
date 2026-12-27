@@ -13,6 +13,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3685" ezremote:identifier="item_1_title" name="Item 1 title" type="ezstring">
           <text>Always up to date with the latest trends</text>
@@ -33,6 +34,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3691" ezremote:identifier="item_2_title" name="Item 2 title" type="ezstring">
           <text>The best marketing agency for fitness businesses</text>
@@ -53,6 +55,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3697" ezremote:identifier="item_3_title" name="Item 3 title" type="ezstring">
           <text>Highly skilled team in online marketing</text>
@@ -73,6 +76,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3703" ezremote:identifier="item_4_title" name="Item 4 title" type="ezstring">
           <text></text>
@@ -91,6 +95,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3709" ezremote:identifier="item_5_title" name="Item 5 title" type="ezstring">
           <text></text>
@@ -109,6 +114,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3715" ezremote:identifier="item_6_title" name="Item 6 title" type="ezstring">
           <text></text>
@@ -127,6 +133,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3721" ezremote:identifier="item_7_title" name="Item 7 title" type="ezstring">
           <text></text>
@@ -145,6 +152,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3727" ezremote:identifier="item_8_title" name="Item 8 title" type="ezstring">
           <text></text>
@@ -187,6 +195,7 @@
           <data-int>0</data-int>
           <data-float></data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4604" ezremote:identifier="item_1_title" name="Item 1 title" type="ezstring">
           <text>Immer auf dem Laufenden über die neuesten Trends</text>
@@ -207,6 +216,7 @@
           <data-int>0</data-int>
           <data-float></data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4608" ezremote:identifier="item_2_title" name="Item 2 title" type="ezstring">
           <text>Die beste Marketingagentur für Fitnessunternehmen</text>
@@ -227,6 +237,7 @@
           <data-int>0</data-int>
           <data-float></data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4612" ezremote:identifier="item_3_title" name="Item 3 title" type="ezstring">
           <text>Hochqualifiziertes Team im Online-Marketing</text>
@@ -247,6 +258,7 @@
           <data-int>0</data-int>
           <data-float></data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4616" ezremote:identifier="item_4_title" name="Item 4 title" type="ezstring">
           <text></text>
@@ -265,6 +277,7 @@
           <data-int>0</data-int>
           <data-float></data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4620" ezremote:identifier="item_5_title" name="Item 5 title" type="ezstring">
           <text></text>
@@ -283,6 +296,7 @@
           <data-int>0</data-int>
           <data-float></data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4624" ezremote:identifier="item_6_title" name="Item 6 title" type="ezstring">
           <text></text>
@@ -301,6 +315,7 @@
           <data-int>0</data-int>
           <data-float></data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4628" ezremote:identifier="item_7_title" name="Item 7 title" type="ezstring">
           <text></text>
@@ -319,6 +334,7 @@
           <data-int>0</data-int>
           <data-float></data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4632" ezremote:identifier="item_8_title" name="Item 8 title" type="ezstring">
           <text></text>

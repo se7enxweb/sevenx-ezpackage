@@ -27,6 +27,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3340" ezremote:identifier="item_1_highlight_title" name="Item 1 hightlight title" type="ezstring">
           <text>10</text>
@@ -49,6 +50,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3348" ezremote:identifier="item_2_highlight_title" name="Item 2 hightlight title" type="ezstring">
           <text>232</text>
@@ -71,6 +73,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3356" ezremote:identifier="item_3_highlight_title" name="Item 3 hightlight title" type="ezstring">
           <text>164</text>
@@ -93,6 +96,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3364" ezremote:identifier="item_4_highlight_title" name="Item 4 hightlight title" type="ezstring">
           <text>15</text>
@@ -115,6 +119,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3372" ezremote:identifier="item_5_highlight_title" name="Item 5 hightlight title" type="ezstring">
           <text></text>
@@ -135,6 +140,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3380" ezremote:identifier="item_6_highlight_title" name="Item 6 hightlight title" type="ezstring">
           <text></text>
@@ -155,6 +161,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3388" ezremote:identifier="item_7_highlight_title" name="Item 7 hightlight title" type="ezstring">
           <text></text>
@@ -175,6 +182,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3396" ezremote:identifier="item_8_highlight_title" name="Item 8 hightlight title" type="ezstring">
           <text></text>
@@ -233,6 +241,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5295" ezremote:identifier="item_1_highlight_title" name="Item 1 hightlight title" type="ezstring">
           <text>10</text>
@@ -255,6 +264,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5299" ezremote:identifier="item_2_highlight_title" name="Item 2 hightlight title" type="ezstring">
           <text>232</text>
@@ -277,6 +287,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5303" ezremote:identifier="item_3_highlight_title" name="Item 3 hightlight title" type="ezstring">
           <text>164</text>
@@ -299,6 +310,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5307" ezremote:identifier="item_4_highlight_title" name="Item 4 hightlight title" type="ezstring">
           <text>15</text>
@@ -321,6 +333,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5311" ezremote:identifier="item_5_highlight_title" name="Item 5 hightlight title" type="ezstring">
           <text></text>
@@ -341,6 +354,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5315" ezremote:identifier="item_6_highlight_title" name="Item 6 hightlight title" type="ezstring">
           <text></text>
@@ -361,6 +375,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5319" ezremote:identifier="item_7_highlight_title" name="Item 7 hightlight title" type="ezstring">
           <text></text>
@@ -381,6 +396,7 @@
           <data-int></data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>1</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5323" ezremote:identifier="item_8_highlight_title" name="Item 8 hightlight title" type="ezstring">
           <text></text>

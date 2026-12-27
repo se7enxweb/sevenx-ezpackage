@@ -22,7 +22,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3849" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="b56c3d4d03220aef9a45587671467943" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3850" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3851" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{"id":409,"label":"Check open positions","type":"internal","target":"link","suffix":"#openpositions"}</text>
+          <text>{"id":409,"label":"Check open positions","type":"internal","target":"link","suffix":"#openpositions","remote_id":"media-o-1185"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3852" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
           <text></text>
@@ -64,13 +64,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4761" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="5a0d68dc1ce169392ee6958881fd101c" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4762" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4763" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{
-    "id": 409,
-    "label": "Unsere Stellenangebote",
-    "type": "internal",
-    "target": "link",
-    "suffix": "#openpositions"
-}</text>
+          <text>{"id":409,"label":"Unsere Stellenangebote","type":"internal","target":"link","suffix":"#openpositions","remote_id":"media-o-1185"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4764" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
           <text></text>

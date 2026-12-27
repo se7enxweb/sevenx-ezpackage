@@ -18,7 +18,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3839" ezremote:identifier="image" name="Image" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3840" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3841" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{"id":672,"label":"Contact An Expert","type":"internal","target":"modal","suffix":null}</text>
+          <text>{"id":672,"label":"Contact An Expert","type":"internal","target":"modal","suffix":null,"remote_id":"media-o-1448"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3842" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
           <MetaData>
@@ -53,13 +53,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4754" ezremote:identifier="image" name="Image" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4755" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4756" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{
-    "id": 672,
-    "label": "Kontaktieren Sie einen Experten",
-    "type": "internal",
-    "target": "modal",
-    "suffix": null
-}</text>
+          <text>{"id":672,"label":"Kontaktieren Sie einen Experten","type":"internal","target":"modal","suffix":null,"remote_id":"media-o-1448"}</text>
         </ezobject:attribute>
       </ezobject:object-translation>
       <ezobject:node-assignment-list>

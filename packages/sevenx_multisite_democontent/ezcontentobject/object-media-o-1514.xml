@@ -13,6 +13,7 @@
           <data-int>2</data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>vimeo</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1853" ezremote:identifier="video_file" name="Video file" type="ezbinaryfile"/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1854" ezremote:identifier="video_identifier" name="Video identifier" type="ezstring">

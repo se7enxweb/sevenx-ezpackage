@@ -25,7 +25,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2046" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="3f702bc7ebd14e0af7f447348ae0483a" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2047" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2048" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{"id":403,"label":"Find out more","type":"internal","target":"link","suffix":null}</text>
+          <text>{"id":403,"label":"Find out more","type":"internal","target":"link","suffix":null,"remote_id":"media-o-1179"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2049" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
           <text></text>
@@ -68,13 +68,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4962" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="90b66aa779cafad7b765fbc4274cce11" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4963" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4964" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{
-    "id": 403,
-    "label": "Mehr erfahren",
-    "type": "internal",
-    "target": "link",
-    "suffix": null
-}</text>
+          <text>{"id":403,"label":"Mehr erfahren","type":"internal","target":"link","suffix":null,"remote_id":"media-o-1179"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4965" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
           <text></text>

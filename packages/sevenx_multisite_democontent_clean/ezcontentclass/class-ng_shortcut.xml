@@ -108,7 +108,7 @@
       <serialized-data-text>N;</serialized-data-text>
       <placement>5</placement>
       <datatype-parameters>
-        <settings>{\n    "selectionMethod": 0,\n    "selectionRoot": "",\n    "rootDefaultLocation": false,\n    "selectionContentTypes": [],\n    "allowedTargetsInternal": [\n        "link",\n        "link_new_tab"\n    ],\n    "allowedTargetsExternal": [\n        "link",\n        "link_new_tab"\n    ],\n    "allowedLinkType": "all",\n    "enableSuffix": true\n}</settings>
+        <settings>{"selectionMethod":0,"selectionRoot":"","rootDefaultLocation":false,"selectionContentTypes":[],"allowedTargetsInternal":["link","link_new_tab"],"allowedTargetsExternal":["link","link_new_tab"],"allowedLinkType":"all","enableSuffix":true}</settings>
       </datatype-parameters>
     </attribute>
     <attribute datatype="xrowmetadata" required="false" searchable="true" information-collector="false" translatable="true">

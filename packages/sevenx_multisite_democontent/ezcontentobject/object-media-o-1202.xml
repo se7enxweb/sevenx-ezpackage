@@ -20,7 +20,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3521" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="a0e48cba661c2940544c937e0ebf0ade" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3522" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3523" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{"id":672,"label":"Let's connect","type":"internal","target":"modal","suffix":null}</text>
+          <text>{"id":672,"label":"Let's connect","type":"internal","target":"modal","suffix":null,"remote_id":"media-o-1448"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3524" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
           <text></text>
@@ -60,13 +60,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4443" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="66866f12452af8928f3aadcb14434a78" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4444" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4445" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{
-    "id": 672,
-    "label": "Mit uns in Verbindung setzen",
-    "type": "internal",
-    "target": "modal",
-    "suffix": null
-}</text>
+          <text>{"id":672,"label":"Mit uns in Verbindung setzen","type":"internal","target":"modal","suffix":null,"remote_id":"media-o-1448"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="4446" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
           <text></text>

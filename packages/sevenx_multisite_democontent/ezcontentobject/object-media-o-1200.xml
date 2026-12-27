@@ -24,10 +24,10 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2815" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="2f4d2aa580e85579751310ac32afc509" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2816" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2817" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{"id":403,"label":"See how we make a difference","type":"internal","target":"link","suffix":null}</text>
+          <text>{"id":403,"label":"See how we make a difference","type":"internal","target":"link","suffix":null,"remote_id":"media-o-1179"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2818" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
-          <text>{"id":421,"label":"Contact Us","type":"internal","target":"link","suffix":null}</text>
+          <text>{"id":421,"label":"Contact Us","type":"internal","target":"link","suffix":null,"remote_id":"media-o-1197"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2819" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
           <MetaData>
@@ -68,22 +68,10 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5200" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="3f5f3eceb36951d0f2af89854afdf285" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5201" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5202" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{
-    "id": 403,
-    "label": "Sehen Sie, wie wir etwas bewegen",
-    "type": "internal",
-    "target": "link",
-    "suffix": null
-}</text>
+          <text>{"id":403,"label":"Sehen Sie, wie wir etwas bewegen","type":"internal","target":"link","suffix":null,"remote_id":"media-o-1179"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5203" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
-          <text>{
-    "id": 421,
-    "label": "Kontaktieren Sie uns",
-    "type": "internal",
-    "target": "link",
-    "suffix": null
-}</text>
+          <text>{"id":421,"label":"Kontaktieren Sie uns","type":"internal","target":"link","suffix":null,"remote_id":"media-o-1197"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5204" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
           <MetaData>

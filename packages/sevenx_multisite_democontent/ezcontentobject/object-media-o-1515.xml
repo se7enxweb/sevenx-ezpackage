@@ -13,6 +13,7 @@
           <data-int>3</data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>dailymotion</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1868" ezremote:identifier="video_file" name="Video file" type="ezbinaryfile"/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1869" ezremote:identifier="video_identifier" name="Video identifier" type="ezstring">

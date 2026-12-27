@@ -13,6 +13,7 @@
           <data-int>0</data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>youtube</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1509" ezremote:identifier="video_file" name="Video file" type="ezbinaryfile"/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1510" ezremote:identifier="video_identifier" name="Video identifier" type="ezstring">

@@ -70,7 +70,16 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="8" name="1" identifier="1" priority="1"/>
+          <option id="7" name="2" identifier="2" priority="2"/>
+          <option id="6" name="3" identifier="3" priority="3"/>
+          <option id="5" name="4" identifier="4" priority="4"/>
+          <option id="4" name="5" identifier="5" priority="5"/>
+          <option id="3" name="6" identifier="6" priority="6"/>
+          <option id="2" name="7" identifier="7" priority="7"/>
+          <option id="1" name="8" identifier="8" priority="8"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezstring" required="false" searchable="true" information-collector="false" translatable="true">
@@ -161,7 +170,16 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="8" name="1" identifier="1" priority="1"/>
+          <option id="7" name="2" identifier="2" priority="2"/>
+          <option id="6" name="3" identifier="3" priority="3"/>
+          <option id="5" name="4" identifier="4" priority="4"/>
+          <option id="4" name="5" identifier="5" priority="5"/>
+          <option id="3" name="6" identifier="6" priority="6"/>
+          <option id="2" name="7" identifier="7" priority="7"/>
+          <option id="1" name="8" identifier="8" priority="8"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezstring" required="false" searchable="true" information-collector="false" translatable="true">
@@ -252,7 +270,16 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="8" name="1" identifier="1" priority="1"/>
+          <option id="7" name="2" identifier="2" priority="2"/>
+          <option id="6" name="3" identifier="3" priority="3"/>
+          <option id="5" name="4" identifier="4" priority="4"/>
+          <option id="4" name="5" identifier="5" priority="5"/>
+          <option id="3" name="6" identifier="6" priority="6"/>
+          <option id="2" name="7" identifier="7" priority="7"/>
+          <option id="1" name="8" identifier="8" priority="8"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezstring" required="false" searchable="true" information-collector="false" translatable="true">
@@ -343,7 +370,16 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="8" name="1" identifier="1" priority="1"/>
+          <option id="7" name="2" identifier="2" priority="2"/>
+          <option id="6" name="3" identifier="3" priority="3"/>
+          <option id="5" name="4" identifier="4" priority="4"/>
+          <option id="4" name="5" identifier="5" priority="5"/>
+          <option id="3" name="6" identifier="6" priority="6"/>
+          <option id="2" name="7" identifier="7" priority="7"/>
+          <option id="1" name="8" identifier="8" priority="8"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezstring" required="false" searchable="true" information-collector="false" translatable="true">
@@ -434,7 +470,16 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="8" name="1" identifier="1" priority="1"/>
+          <option id="7" name="2" identifier="2" priority="2"/>
+          <option id="6" name="3" identifier="3" priority="3"/>
+          <option id="5" name="4" identifier="4" priority="4"/>
+          <option id="4" name="5" identifier="5" priority="5"/>
+          <option id="3" name="6" identifier="6" priority="6"/>
+          <option id="2" name="7" identifier="7" priority="7"/>
+          <option id="1" name="8" identifier="8" priority="8"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezstring" required="false" searchable="true" information-collector="false" translatable="true">
@@ -525,7 +570,16 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="8" name="1" identifier="1" priority="1"/>
+          <option id="7" name="2" identifier="2" priority="2"/>
+          <option id="6" name="3" identifier="3" priority="3"/>
+          <option id="5" name="4" identifier="4" priority="4"/>
+          <option id="4" name="5" identifier="5" priority="5"/>
+          <option id="3" name="6" identifier="6" priority="6"/>
+          <option id="2" name="7" identifier="7" priority="7"/>
+          <option id="1" name="8" identifier="8" priority="8"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezstring" required="false" searchable="true" information-collector="false" translatable="true">
@@ -616,7 +670,16 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="8" name="1" identifier="1" priority="1"/>
+          <option id="7" name="2" identifier="2" priority="2"/>
+          <option id="6" name="3" identifier="3" priority="3"/>
+          <option id="5" name="4" identifier="4" priority="4"/>
+          <option id="4" name="5" identifier="5" priority="5"/>
+          <option id="3" name="6" identifier="6" priority="6"/>
+          <option id="2" name="7" identifier="7" priority="7"/>
+          <option id="1" name="8" identifier="8" priority="8"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezstring" required="false" searchable="true" information-collector="false" translatable="true">
@@ -707,7 +770,16 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="8" name="1" identifier="1" priority="1"/>
+          <option id="7" name="2" identifier="2" priority="2"/>
+          <option id="6" name="3" identifier="3" priority="3"/>
+          <option id="5" name="4" identifier="4" priority="4"/>
+          <option id="4" name="5" identifier="5" priority="5"/>
+          <option id="3" name="6" identifier="6" priority="6"/>
+          <option id="2" name="7" identifier="7" priority="7"/>
+          <option id="1" name="8" identifier="8" priority="8"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezstring" required="false" searchable="true" information-collector="false" translatable="true">
