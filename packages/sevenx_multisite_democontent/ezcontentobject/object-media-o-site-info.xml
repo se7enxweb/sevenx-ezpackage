@@ -9,7 +9,9 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2626" ezremote:identifier="site_name" name="Site name" type="ezstring">
           <text>Fit &amp; Healthy</text>
         </ezobject:attribute>
-        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2627" ezremote:identifier="site_logo" name="Site logo" type="ezbinaryfile"/>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2627" ezremote:identifier="site_logo" name="Site logo" type="ezbinaryfile">
+          <binary-file filesize="8208" filename="fit-healthy-site-logo.svg" original-filename="site-logo.svg" mime-type="image/svg+xml" filekey="c9cd956f29b6fc804d7a5ff8f2c89deb"/>
+        </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2628" ezremote:identifier="site_opengraph_image" name="Site Open Graph image" type="ezimage" image-file-key="40a84fe6a7efeed988b4bee5b475ec1a" alternative-text="Fit &amp; Healthy"/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2629" ezremote:identifier="favicon_32x32" name="Favicon 32x32" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2630" ezremote:identifier="favicon_128x128" name="Favicon 128x128" type="ezimage" alternative-text=""/>
@@ -27,6 +29,7 @@
               <relation-item priority="3" contentobject-remote-id="media-o-973"/>
               <relation-item priority="4" contentobject-remote-id="media-o-979"/>
               <relation-item priority="5" contentobject-remote-id="media-o-982"/>
+              <relation-item priority="6" contentobject-remote-id="showcase-s1-tour"/>
             </relation-list>
           </related-objects>
         </ezobject:attribute>
@@ -34,9 +37,10 @@
           <related-objects>
             <relation-list>
               <relation-item priority="1" contentobject-remote-id="media-o-979"/>
-              <relation-item priority="2" contentobject-remote-id="media-o-1011"/>
-              <relation-item priority="3" contentobject-remote-id="media-o-1148"/>
-              <relation-item priority="4" contentobject-remote-id="media-o-1509"/>
+              <relation-item priority="2" contentobject-remote-id="media-o-9501"/>
+              <relation-item priority="3" contentobject-remote-id="media-o-1011"/>
+              <relation-item priority="4" contentobject-remote-id="media-o-1148"/>
+              <relation-item priority="5" contentobject-remote-id="media-o-1509"/>
             </relation-list>
           </related-objects>
         </ezobject:attribute>
