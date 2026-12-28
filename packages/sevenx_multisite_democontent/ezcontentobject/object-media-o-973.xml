@@ -53,11 +53,13 @@
           <data-int>0</data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>3</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1003" ezremote:identifier="view_type" name="View type" type="sckenhancedselection">
           <data-int>0</data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>standard_with_intro</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1004" ezremote:identifier="internal_redirect" name="Internal redirect" type="ezobjectrelation"/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1005" ezremote:identifier="external_redirect" name="External redirect" type="ezurl"/>

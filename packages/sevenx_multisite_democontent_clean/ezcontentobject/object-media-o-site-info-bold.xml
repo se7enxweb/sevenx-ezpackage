@@ -34,7 +34,7 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2651" ezremote:identifier="favicon_180x180" name="Favicon 180x180" type="ezimage" image-file-key="e0a4c9175add985d0d29869c933706e6" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2652" ezremote:identifier="favicon_192x192" name="Favicon 192x192" type="ezimage" image-file-key="99f806978c1509712eaa33f85501ed7f" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2653" ezremote:identifier="related_cookie_policy" name="Related cookie policy" type="ezobjectrelation">
-          <related-object-remote-id>media-o-1512</related-object-remote-id>
+          <related-object-remote-id>media-o-cookie-policy-bold</related-object-remote-id>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2654" ezremote:identifier="rss_feed" name="RSS feed" type="ezstring">
           <text></text>

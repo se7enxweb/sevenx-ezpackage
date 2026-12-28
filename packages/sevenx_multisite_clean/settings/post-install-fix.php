@@ -447,10 +447,6 @@ if ( !function_exists( 'sevenxFixPackageNodesAndExplayouts' ) )
         // may have linked them to the wrong object due to package/actual ID drift.
         sevenxFixEzTagsFromPackage( $packageDir, $packageObjectMap );
 
-        // Remap any numeric <embed object_id="..."/> or <embed-node node_id="..."/> 
-        // references in ezxmltext fields from package IDs to installed IDs.
-        sevenxFixEmbeddedObjectIDs( $packageObjectMap, $packageNodeMap );
-
         // Everything above rewrote settings and content ids AFTER the package
         // installer had already populated caches. sevenxFixMenuINIFiles() writes
         // a fresh menu.ini per siteaccess with this install's node ids, and the
@@ -804,58 +800,6 @@ if ( !function_exists( 'sevenxRegenerateURLAliases' ) )
 
         eZDebug::writeNotice( "Regenerated URL aliases for $count nodes, $changed changed", __FUNCTION__ );
         return true;
-    }
-}
-
-if ( !function_exists( 'sevenxFixEmbeddedObjectIDs' ) )
-{
-    function sevenxFixEmbeddedObjectIDs( $packageObjectMap, $packageNodeMap )
-    {
-        $db = eZDB::instance();
-
-        $rows = $db->arrayQuery( "
-            SELECT a.id, a.version, a.data_text
-            FROM ezcontentobject_attribute a
-            JOIN ezcontentclass_attribute ca ON a.contentclassattribute_id = ca.id
-            WHERE ca.data_type_string = 'ezxmltext'
-              AND a.data_text LIKE '%<embed%'" );
-
-        $fixed = 0;
-        foreach ( $rows as $row )
-        {
-            $data = $row['data_text'];
-            $newData = $data;
-
-            if ( preg_match_all( '/<embed[^>]+object_id="(\d+)"/', $data, $m ) )
-            {
-                foreach ( $m[1] as $packageId )
-                {
-                    if ( isset( $packageObjectMap[(int)$packageId] ) )
-                    {
-                        $newData = preg_replace( '/(<embed[^>]*)object_id="' . (int)$packageId . '"/', '$1object_id="' . (int)$packageObjectMap[(int)$packageId] . '"', $newData, 1 );
-                    }
-                }
-            }
-
-            if ( preg_match_all( '/<embed-node[^>]+node_id="(\d+)"/', $data, $m ) )
-            {
-                foreach ( $m[1] as $packageNodeId )
-                {
-                    if ( isset( $packageNodeMap[(int)$packageNodeId] ) )
-                    {
-                        $newData = preg_replace( '/(<embed-node[^>]*)node_id="' . (int)$packageNodeId . '"/', '$1node_id="' . (int)$packageNodeMap[(int)$packageNodeId] . '"', $newData, 1 );
-                    }
-                }
-            }
-
-            if ( $newData !== $data )
-            {
-                $db->query( 'UPDATE ezcontentobject_attribute SET data_text = \'' . $db->escapeString( $newData ) . '\' WHERE id = ' . (int)$row['id'] . ' AND version = ' . (int)$row['version'] );
-                $fixed++;
-            }
-        }
-
-        eZDebug::writeNotice( "Remapped embedded object IDs in $fixed ezxmltext attributes", __FUNCTION__ );
     }
 }
 

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ezremote:object xmlns:ezremote="http://ez.no/ezobject" xmlns:ezobject="http://ez.no/object/" ezremote:id="90001" name="Bold Agency cookie policy - [COOKIE POLICY]" ezremote:section_id="3" ezremote:owner_id="14" ezremote:class_id="222" ezremote:published="Tue, 01 Sep 2026 05:07:46 GMT" ezremote:modified="Tue, 01 Sep 2026 05:07:46 GMT" remote_id="media-o-cookie-policy-bold" class_remote_id="32d1ded9703a2611fd3f1ef7681bd3f6" ezremote:class_identifier="ng_cookie_policy" ezremote:always_available="1" initial_language="eng-US">
+  <ezobject:version-list xmlns:ezobject="http://ez.no/object/" active_version="1">
+    <ezobject:version xmlns:ezremote="http://ez.no/ezobject" ezremote:version="1" ezremote:status="1" ezremote:created="Tue, 01 Sep 2026 05:07:45 GMT" ezremote:modified="Tue, 01 Sep 2026 05:07:45 GMT" initial_language="eng-US">
+      <ezobject:object-translation language="eng-US" object_name="Bold Agency cookie policy - [COOKIE POLICY]">
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9000" ezremote:identifier="title" name="Title" type="ezstring">
+          <text>Bold Agency cookie policy</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9001" ezremote:identifier="ribbon_heading" name="[Ribbon] heading" type="ezstring">
+          <text>This site uses cookies.</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9002" ezremote:identifier="ribbon_description" name="[Ribbon] Description" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/"><paragraph>To make this website run properly and to improve your experience, we use cookies. For more detailed information, please check our <link node_remote_id="media-n-1063">Cookie policy</link>.</paragraph></section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9003" ezremote:identifier="ribbon_settings_label" name="[Ribbon] Settings label" type="ezstring">
+          <text>Customize settings</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9004" ezremote:identifier="ribbon_button_accept_all_label" name="[Ribbon] Button &quot;Accept All&quot; label" type="ezstring">
+          <text>Accept all</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9005" ezremote:identifier="ribbon_button_save_label" name="[Ribbon] Button &quot;Save&quot; label" type="ezstring">
+          <text>Save and close</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9006" ezremote:identifier="necessary_label" name="[Necessary] Label" type="ezstring">
+          <text>Necessary cookies</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9007" ezremote:identifier="necessary_description" name="[Necessary] Description" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/"><paragraph>Necessary cookies enable core functionality. The website cannot function properly without these cookies, and they can only be disabled by changing your browser preferences.</paragraph></section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9008" ezremote:identifier="analytics_is_active" name="[Analytics] Is active" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9009" ezremote:identifier="analytics_default_state" name="[Analytics] Default state" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9010" ezremote:identifier="analytics_label" name="[Analytics] Label" type="ezstring">
+          <text>Analytics cookies</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9011" ezremote:identifier="analytics_description" name="[Analytics] Description" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/"><paragraph>Analytics cookies help us improve our website by collecting and reporting information on its usage.</paragraph></section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9012" ezremote:identifier="analytics_on_accept" name="[Analytics] On accept" type="eztext">
+          <text></text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9013" ezremote:identifier="analytics_on_revoke" name="[Analytics] On revoke" type="eztext">
+          <text></text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9014" ezremote:identifier="marketing_is_active" name="[Marketing] Is active" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9015" ezremote:identifier="marketing_default_state" name="[Marketing] Default state" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9016" ezremote:identifier="marketing_label" name="[Marketing] Label" type="ezstring">
+          <text>Marketing cookies</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9017" ezremote:identifier="marketing_description" name="[Marketing] Description" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/"><paragraph>Marketing cookies are used to show visitors relevant content across websites.</paragraph></section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9018" ezremote:identifier="marketing_on_accept" name="[Marketing] On accept" type="eztext">
+          <text></text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9019" ezremote:identifier="marketing_on_revoke" name="[Marketing] On revoke" type="eztext">
+          <text></text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9020" ezremote:identifier="social_sharing_is_active" name="[Social sharing] Is active" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9021" ezremote:identifier="social_sharing_default_state" name="[Social sharing] Default state" type="ezboolean">
+          <value>0</value>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9022" ezremote:identifier="social_sharing_label" name="[Social sharing] Label" type="ezstring">
+          <text>Social cookies</text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9023" ezremote:identifier="social_sharing_description" name="[Social sharing] Description" type="ezxmltext">
+          <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/"><paragraph>Social cookies let you share pages and see content of social networks.</paragraph></section>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9024" ezremote:identifier="social_sharing_on_accept" name="[Social sharing] On accept" type="eztext">
+          <text></text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9025" ezremote:identifier="social_sharing_on_revoke" name="[Social sharing] On revoke" type="eztext">
+          <text></text>
+        </ezobject:attribute>
+        <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="9026" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
+          <MetaData>
+            <title/>
+            <keywords/>
+            <description/>
+            <canonical_url/>
+            <priority/>
+            <change>daily</change>
+            <sitemap_use>1</sitemap_use>
+            <og_image/>
+            <og_image_width/>
+            <og_image_height/>
+            <og_image_alt/>
+            <og_image_type/>
+          </MetaData>
+        </ezobject:attribute>
+      </ezobject:object-translation>
+      <ezobject:node-assignment-list>
+        <node-assignment is-main-node="1" parent-node-remote-id="media-n-configuration" name="Bold Agency cookie policy - [COOKIE POLICY]" node-id="90001" remote-id="1aed4b43dc2cd299005ddf6738cd5af5" sort-field="path" sort-order="1" priority="0"/>
+      </ezobject:node-assignment-list>
+    </ezobject:version>
+  </ezobject:version-list>
+</ezremote:object>

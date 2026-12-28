@@ -38,10 +38,10 @@
           </related-objects>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2058" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{"id":174,"label":"Button A","type":"internal","target":"link","suffix":null}</text>
+          <text>{"id":174,"label":"Button A","type":"internal","target":"link","suffix":null,"remote_id":"media-o-950"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2059" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
-          <text>{"id":197,"label":"Button B","type":"internal","target":"link","suffix":null}</text>
+          <text>{"id":197,"label":"Button B","type":"internal","target":"link","suffix":null,"remote_id":"media-o-973"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2060" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
           <MetaData>

@@ -13,6 +13,7 @@
           <data-int>0</data-int>
           <data-float>0</data-float>
           <data-text></data-text>
+          <identifiers><identifier>upload</identifier></identifiers>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1883" ezremote:identifier="video_file" name="Video file" type="ezbinaryfile">
           <binary-file filesize="4510015" filename="b7c0e28d.mp4" original-filename="man_gym_dumbel-SMALL-test.mp4" mime-type="video/mp4" filekey="813ee28aa379913cd3d5739950deb17d"/>

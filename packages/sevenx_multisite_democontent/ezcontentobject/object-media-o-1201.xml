@@ -25,7 +25,7 @@
           <text></text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3760" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
-          <text>{"id":421,"label":null,"type":"internal","target":"link_new_tab","suffix":null}</text>
+          <text>{"id":421,"label":null,"type":"internal","target":"link_new_tab","suffix":null,"remote_id":"media-o-1197"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3761" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
           <MetaData>

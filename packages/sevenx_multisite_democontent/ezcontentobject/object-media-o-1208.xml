@@ -23,10 +23,10 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3492" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="9f654795a01792819ec7dca3ec903611" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3493" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3494" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{"id":409,"label":"View open positions","type":"internal","target":"link","suffix":"#openpositions"}</text>
+          <text>{"id":409,"label":"View open positions","type":"internal","target":"link","suffix":"#openpositions","remote_id":"media-o-1185"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3495" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
-          <text>{"id":363,"label":"Find us on Glassdoor","type":"external","target":"link_new_tab","suffix":null,"url":"https:\/\/www.glassdoor.com"}</text>
+          <text>{"label":"Find us on Glassdoor","type":"external","target":"link_new_tab","suffix":null,"url":"https://www.glassdoor.com"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="3496" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
           <MetaData>
@@ -66,16 +66,10 @@
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5384" ezremote:identifier="image" name="Image" type="ezimage" image-file-key="3eec0f6f1e471bb28f85fed18a9a322d" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5385" ezremote:identifier="image_mobile" name="Image mobile" type="ezimage" alternative-text=""/>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5386" ezremote:identifier="link_1" name="Link 1" type="ngenhancedlink">
-          <text>{
-    "id": 409,
-    "label": "Offene Stellen anzeigen",
-    "type": "internal",
-    "target": "link",
-    "suffix": "#openpositions"
-}</text>
+          <text>{"id":409,"label":"Offene Stellen anzeigen","type":"internal","target":"link","suffix":"#openpositions","remote_id":"media-o-1185"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5387" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
-          <text>{"id":367,"label":"Finden Sie uns auf Glassador","type":"external","target":"link_new_tab","suffix":null,"url":"https:\/\/www.glassdoor.com"}</text>
+          <text>{"label":"Finden Sie uns auf Glassador","type":"external","target":"link_new_tab","suffix":null,"url":"https://www.glassdoor.com"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="5388" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
           <MetaData>

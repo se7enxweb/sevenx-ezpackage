@@ -25,7 +25,7 @@
           <text>{"type":"external","url":"https:\/\/se7enx.com","target":"_blank"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1831" ezremote:identifier="link_2" name="Link 2" type="ngenhancedlink">
-          <text>{"type":"internal","id":235,"label":"Contact Us","target":"_blank"}</text>
+          <text>{"type":"internal","id":235,"label":"Contact Us","target":"_blank","remote_id":"media-o-1011"}</text>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="1832" ezremote:identifier="metadata" name="Meta Data" type="xrowmetadata">
           <MetaData>

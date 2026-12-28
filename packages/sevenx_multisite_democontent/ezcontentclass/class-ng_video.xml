@@ -70,7 +70,12 @@
         <multiselect>0</multiselect>
         <expanded>0</expanded>
         <query/>
-        <options/>
+        <options>
+          <option id="1" name="YouTube" identifier="youtube" priority="1"/>
+          <option id="2" name="Vimeo" identifier="vimeo" priority="1"/>
+          <option id="3" name="Dailymotion" identifier="dailymotion" priority="1"/>
+          <option id="4" name="Uploaded video" identifier="upload" priority="1"/>
+        </options>
       </datatype-parameters>
     </attribute>
     <attribute datatype="ezbinaryfile" required="false" searchable="true" information-collector="false" translatable="true">

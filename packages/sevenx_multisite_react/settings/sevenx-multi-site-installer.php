@@ -1970,11 +1970,12 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
     }
 
     /**
-     * Gives the Anonymous role's content/read policy of the Standard section the limitation parameters Node = the
-     * content root and Subtree = the other top-level subtrees (every child of the content root except $excluded, and
-     * every other child of the root node). Any Node or Subtree values it had are replaced; Section and
-     * everything else stay. The policy is the one whose limitations are Section = Standard alone (with Node and
-     * Subtree on a rerun). True, or the reason nothing was changed.
+     * Splits the Anonymous role's content/read policy of the Standard section in two: Section and Node = the content
+     * root, and Section and Subtree = the other top-level subtrees (every child of the content root except $excluded,
+     * and every other child of the root node). Two policies, because Exponential reads Node and Subtree of one policy
+     * as alternatives, while the Platform, which can use the same database, requires both; apart they mean the same
+     * in both. The policy is the one whose limitations are Section = Standard alone; on a rerun the policies with
+     * Node or Subtree next to it are replaced. True, or the reason nothing was changed.
      */
     static function limitAnonymousReadToPublicSubtrees( eZContentObjectTreeNode $contentRoot, eZContentObjectTreeNode $excluded )
     {
@@ -1984,6 +1985,7 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $standard = eZSection::fetchByIdentifier( 'standard', false );
         $standardID = $standard ? (int)$standard['id'] : 1;
         $policy = false;
+        $furtherPolicyIDs = array();
         foreach ( $role->policyList() as $candidate )
         {
             if ( $candidate->attribute( 'module_name' ) !== 'content' || $candidate->attribute( 'function_name' ) !== 'read' )
@@ -1999,8 +2001,10 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             }
             if ( $sectionValues === array( $standardID ) && !array_diff( $identifiers, array( 'Section', 'Node', 'Subtree' ) ) )
             {
-                $policy = $candidate;
-                break;
+                if ( !$policy )
+                    $policy = $candidate;
+                else if ( count( $identifiers ) > 1 )
+                    $furtherPolicyIDs[] = (int)$candidate->attribute( 'id' );
             }
         }
         if ( !$policy )
@@ -2028,9 +2032,11 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
             if ( in_array( $limitation->attribute( 'identifier' ), array( 'Node', 'Subtree' ), true ) )
                 eZPolicyLimitation::removeByID( $limitation->attribute( 'id' ) );
         }
+        foreach ( $furtherPolicyIDs as $furtherPolicyID )
+            eZPolicy::removeByID( $furtherPolicyID );
         $policy->appendLimitation( 'Node', array( (int)$contentRoot->attribute( 'node_id' ) ) );
         if ( $subtrees )
-            $policy->appendLimitation( 'Subtree', $subtrees );
+            $role->appendPolicy( 'content', 'read', array( 'Section' => array( $standardID ), 'Subtree' => $subtrees ) );
         $db->commit();
         eZRole::expireCache();
         return true;
@@ -5400,6 +5406,11 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $roles[] = array(
             'name' => 'Anonymous',
             'policies' => array( $tagsViewPolicy )
+        );
+        // The Platform, on the same database, shows the tags of a page to a visitor with tags/read only.
+        $roles[] = array(
+            'name' => 'Anonymous',
+            'policies' => array( array( 'module' => 'tags', 'function' => 'read' ) )
         );
         $roles[] = array(
             'name' => 'Member',
