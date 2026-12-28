@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <content-object>
-  <object-files-list>
+  <object-files-list><object-file filename="object-media-o-1178.xml" />
     <object-file filename="object-media-o-41.xml" />
     <object-file filename="object-media-o-49.xml" />
     <object-file filename="object-media-o-50.xml" />
@@ -25,7 +25,7 @@
     <object-file filename="object-media-o-components-lead.xml" />
     <object-file filename="object-media-o-components-logos.xml" />
     <object-file filename="object-media-o-components-quote.xml" />
-    <object-file filename="object-media-o-1178.xml" />
+    
     <object-file filename="object-media-o-1511.xml" />
     <object-file filename="object-media-o-1512.xml" />
     <object-file filename="object-media-o-1177.xml" />
