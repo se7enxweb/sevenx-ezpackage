@@ -4851,7 +4851,9 @@ class sevenxMultiSiteInstaller extends eZSiteInstaller
         $php = ( php_sapi_name() === 'cli' && PHP_BINARY !== '' ) ? PHP_BINARY : ( is_file( PHP_BINDIR . '/php' ) ? PHP_BINDIR . '/php' : 'php' );
         $command = 'cd ' . escapeshellarg( eZSys::rootDir() ) . ' && ' . escapeshellarg( $php ) . ' '
                  . escapeshellarg( eZExtension::baseDirectory() . '/sevenx_themes_react/bin/php/reactconfig.php' )
-                 . ' --siteaccess=' . escapeshellarg( $siteaccess ) . ' 2>&1';
+                 . ' --siteaccess=' . escapeshellarg( $siteaccess )
+                 // An installation run by root: a script refuses root without this option.
+                 . ( function_exists( 'posix_geteuid' ) && posix_geteuid() === 0 ? ' --allow-root-user' : '' ) . ' 2>&1';
         if ( !$canExec )
         {
             $this->reactSSRSay( 'Write the SSR site configuration later: ' . $command );
