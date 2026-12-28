@@ -9,7 +9,9 @@
   <remote>
     <site-url>http://alpha.se7enx.com/</site-url>
     <url>http://alpha.se7enx.com/class/view/20</url>
-    <groups/>
+    <groups>
+      <group id="1" name="Content"/>
+    </groups>
     <id>20</id>
     <created>1788850298</created>
     <modified>1789266517</modified>
